@@ -6,6 +6,8 @@ I’ve divided this page into two main sections, user-facing features and the ac
 
 Whenever you save your game or add/delete save states or cheats, the data will by synced to your other devices in the background. The goal is for this process to be fully automatic, but allow for some control when necessary.
 
+![Dropbox Sync Overview](https://github.com/rileytestut/indigo/blob/gh-pages/assets/images/posts/features/dropbox_sync_overview.png)
+
 ## Dropbox and Google Drive as Backends
 
 GBA4iOS used Dropbox for all of its syncing functionality. While this made sense at the time, Dropbox has become increasingly less popular, and almost everyone has a Google account. As a result, Delta will fully support both Dropbox and Google Drive. This allows users to choose the option that makes the most sense for them, which is important since this is a feature I think everyone should have enabled.
@@ -35,6 +37,8 @@ Since this functionality is already built into Dropbox and Google Drive, I am pl
 Just like with GBA4iOS, data integrity is the #1 priority for syncing. As a result, Delta will defer as much as possible to the user for decisions when it is not 100% sure what the right answer is. While this means there may be more “Resolve Conflict” screens than similar syncing approaches, I believe this is essential to ensure no data is lost.
 
 I’m very happy that in the 4 years since GBA4iOS, I have yet to hear a story about how someone lost their data due to a bug in the syncing logic. I truly believe this is because of the very conservative approach taken by GBA4iOS when making conflict resolution decisions, and I aim for Delta to be just as reliable as GBA4iOS.
+
+![Dropbox Sync Conflict Resolution](https://github.com/rileytestut/indigo/blob/gh-pages/assets/images/posts/features/dropbox_sync_detail.png)
 
 # Implemetation - Harmony
 
