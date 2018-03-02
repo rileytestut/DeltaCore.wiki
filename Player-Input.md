@@ -21,7 +21,7 @@ However, the buttons on MFi controllers don't exactly match up with any of Delta
 
 Of course, these default input mappings may not work well for you or the games you're playing, so you are able to create your own input mappings to change _any_ controller input to the game input of your choice. Additionally, you'll even be able to map controller inputs to certain Delta features such as Fast Forwarding or Save States for even more convenience!
 
-![Input Mapping](https://github.com/rileytestut/indigo/blob/gh-pages/assets/images/posts/delta/input_mapping.png)
+>![Input Mapping](https://github.com/rileytestut/indigo/blob/gh-pages/assets/images/posts/delta/input_mapping.png)
 
 ## External Keyboard
 
