@@ -9,3 +9,5 @@ Delta Emulator is an iOS multi-system emulator that is made by Riley Testut, the
 * 
 
 ## [Delta Inputs](https://github.com/rileytestut/DeltaCore/wiki/Input)
+
+## [Delta Cloud Syncing](https://github.com/rileytestut/DeltaCore/wiki/Syncing)
