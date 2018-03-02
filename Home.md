@@ -8,5 +8,4 @@ Delta Emulator is an iOS multi-system emulator that is made by Riley Testut, the
 * Super Nintendo Entertainment System
 * 
 
-## [Delta Inputs](/wiki/Input)
-
+## [Delta Inputs](https://github.com/rileytestut/DeltaCore/wiki/Input)
