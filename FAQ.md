@@ -35,7 +35,7 @@ While playing a game, tap the Menu button, then tap the "Fast Forward" icon (two
 **How do I sustain a button?**
 While playing a game, tap the Menu button, then tap the "Sustain Button" icon. Or, if you have an MFi controller connected to your device, you can configure one of the buttons to enter sustain button mode whenever it is held down. Once you have done this, either tap the button you want to remain pressed, or press anywhere there isn't a button to cancel or un-sustain a previously sustained button.
 
-**Can I link two devices with Delta running over WiFi/Bluetooth so I can trade Pokemon/battle/whatever else requires two GBAs? **
+**Can I link two devices with Delta running over WiFi/Bluetooth so I can trade Pokemon/battle/whatever else requires two GBAs?**
 Not yet, but you can transfer the saves to your computer and link them together using a program such as [VBA-Link](http://www.vbalink.info/download-gba-emulator.htm).
 
 ## Save States
