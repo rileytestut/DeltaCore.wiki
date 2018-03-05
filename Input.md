@@ -11,7 +11,7 @@ Delta will support customizable controller skins, which will handle touches and 
 
 ![SNES Controller Skin](https://github.com/rileytestut/indigo/blob/gh-pages/assets/images/posts/delta/snes_controller_skin.png)
 
-However, you are not limited to these standard controller skins. Additional controller skins can be easily created by others and downloaded from Safari, allowing anyone to design and share their own controller skins with the world. The tutorial can be found [here.](url)
+However, you are not limited to these standard controller skins. Additional controller skins can be easily created by others and downloaded from Safari, allowing anyone to design and share their own controller skins with the world. The tutorial can be found [here.](/rileytestut/DeltaCore/wiki/Skins)
 
 ## MFi Controllers
 
