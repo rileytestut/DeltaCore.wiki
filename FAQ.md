@@ -25,7 +25,7 @@ Simply long-press the image of the ROM you want to delete, press the delete butt
 Yes, but only save files (.sav), not save states or cheats. Open iTunes with your iOS device plugged in, then click on your device in the top right corner. Click "Apps" at the top of the screen, then scroll to down to the "File Sharing" section. Click Delta, and now you can drag saves in or out.
 
 **If I delete Delta, will I lose my data?** 
-Yes. If the app no longer opens, copy your ROMs and save files to your computer so they are not lost, then you can try reinstalling the app and dragging your data back in. However, even if you do delete the app from your phone, your data in Dropbox pr Google Drive will be safe.
+Yes. If the app no longer opens, copy your ROMs and save files to your computer so they are not lost, then you can try reinstalling the app and dragging your data back in. However, even if you do delete the app from your phone, your data in Dropbox or Google Drive will be safe.
 
 ## General Features
 
