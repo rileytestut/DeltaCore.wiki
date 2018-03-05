@@ -12,6 +12,6 @@ Follow [@rileytestut](https://twitter.com/rileytestut/) and [@1carolinemoore](ht
 * Super Nintendo Entertainment System
 * Nintendo 64 (currently in development)
 
-## [Delta Inputs](https://github.com/rileytestut/DeltaCore/wiki/Input)
+## [Delta Inputs](/rileytestut/DeltaCore/wiki/Input)
 
-## [Delta Cloud Syncing](https://github.com/rileytestut/DeltaCore/wiki/Syncing)
+## [Delta Cloud Syncing](/rileytestut/DeltaCore/wiki/Syncing)
