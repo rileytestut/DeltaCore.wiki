@@ -1,0 +1,110 @@
+# Delta Emulator
+## Frequently Asked Questions
+
+**How can I install Delta Emulator?**
+Unlike other iOS apps, you cannot install Delta from the app store. As of right now, there is not currently a method for installing Delta while it is in closed beta.
+
+**What devices are supported?**
+Delta supports all device iOS 10+, including the iPhone X! In its current state, Delta does not have full iPad support (its letterboxed), but it is coming soon!
+
+## Usage
+
+**How do I add games to Delta?**
+There are currently 2 ways to add games to Delta:
+1. Open a web browser (Ex. Safari, Chrome, etc.) on your iOS device, go to the ROM website of your choice, then find the game you want to download. Begin the download, and wait until it completes. Once it's downloaded, tap either "Open in Delta..." or "Open in..." and tap Delta, and it'll then open Delta with the game ready for you to play. The "Open in" button will also work with any other application that you may store your games in. (Ex. Google Drive, Dropbox, Files, etc.)
+2. Download the game you want from any ROM website on your computer. Open iTunes with your iOS device plugged in, then click on your device in the top right corner. Click "Apps" at the top of the screen, then scroll to down to the "File Sharing" section. Click Delta, then drag in the games you want to play.
+
+Note: In the future there will likely be these additional methods:
+* Tap the plus button in the top right corner of the main screen to launch the in-app web browser. Open the ROM website of your choice, then find the game you want to download. Begin the download, and it'll automatically appear for you to play when it's done.
+* If you already have ROMs for Delta in Google Drive: Tap on the setting button in top left corner of the main screen, then scroll down and activate Google Drive ROM syncing on your device. Both the ROMs and saves you may have should begin to download automatically.
+
+**How do I delete games from Delta?**
+Simply long-press the image of the ROM you want to delete, press the delete button and confirm any additional dialogue that pops up. Any save data that you have in Dropbox or Google Drive will __not__ be deleted.
+
+**Can I transfer files between my device and my computer?**
+Yes, but only save files (.sav), not save states or cheats. Open iTunes with your iOS device plugged in, then click on your device in the top right corner. Click "Apps" at the top of the screen, then scroll to down to the "File Sharing" section. Click Delta, and now you can drag saves in or out.
+
+**If I delete Delta, will I lose my data?** 
+Yes. If the app no longer opens, copy your ROMs and save files to your computer so they are not lost, then you can try reinstalling the app and dragging your data back in. However, even if you do delete the app from your phone, your data in Dropbox pr Google Drive will be safe.
+
+## General Features
+
+**How can I enable Fast-Forward?**
+While playing a game, tap the Menu button, then tap the "Fast Forward" icon (two arrows pointed right). Or, if you have an MFi controller connected to your device, you can configure one of the buttons to fast forward whenever it is held down.
+
+**How do I sustain a button?**
+While playing a game, tap the Menu button, then tap the "Sustain Button" icon. Or, if you have an MFi controller connected to your device, you can configure one of the buttons to enter sustain button mode whenever it is held down. Once you have done this, either tap the button you want to remain pressed, or press anywhere there isn't a button to cancel or un-sustain a previously sustained button.
+
+**Can I link two devices with Delta running over WiFi/Bluetooth so I can trade Pokemon/battle/whatever else requires two GBAs? **
+Not yet, but you can transfer the saves to your computer and link them together using a program such as [VBA-Link](http://www.vbalink.info/download-gba-emulator.htm).
+
+## Save States
+
+**How can I save a save state?**
+While playing a game, tap the Menu button, then tap "Save State". From the menu that appears, you can tap on a "General" save state to overwrite it, or tap the plus button in the top left to create a new save state. A snapshot of your game and a time signature will be used to help identify the save state.
+
+**How can I load a save state?**
+While playing a game, tap the Menu button, then tap "Load State". Tap the save state you want to load, and the game will resume from that point. When this action is performed an Auto save state will be created to allow you to return to your previous position in the game if the load was a mistake.
+
+**Can I rename save states?**
+Yes, while playing a game, tap the Menu button, then tap either "Save State" or "Load State". Now, tap and hold on any save (Auto save excluded), and an options list will pop up. Tap "Rename", enter the new name into the dialogue that appears, then tap "Rename".
+
+**Can I protect save states from being overwritten by accident?**
+While playing a game, tap the Menu button, then tap either "Save State" or "Load State". Now, long-press on any save (Auto saves excluded), and a dialogue will pop up asking you if you want to rename the save state or lock/unlock the save state. Tap "Lock", and the save state will be moved into the "Locked" section. You cannot overwrite a locked save state, but you can still load it and delete it. If you want to unlock a save state, tap and hold the locked save state, then tap "Unlock".
+
+## Cheats
+
+**How do I access the Cheats menu?**
+While playing a game, tap the Menu button, then tap the "Cheat Codes" icon.
+
+**How can I enable/disable cheats?**
+From the Cheats menu, tap a cheat to toggle between it being enabled and disabled.
+
+**How can I add new cheats?**
+From the Cheats menu, tap Edit, then tap the plus button. A new cheat menu will appear, where you can name the cheat, select what type of cheat it is, and then finally type the cheat code itself. The Cheat Code will automatically be on.
+
+**What types of cheats are supported?**
+* Super Nintendo Entertainment System: ???
+* Game Boy Advance: GameShark v3, Action Replay, and Code Breaker. 
+* Game Boy (Color): GameShark and Game Genie.
+
+## Dropbox / Google Drive Sync
+
+**How do I enable syncing?**
+From the main menu, tap the settings icon in the top left corner. Scroll down to "Syncing", then tap it to open up the Syncing menu. From here, you can toggle the switch at the top on, which will give you the option to sign into Dropbox or Google Drive, depending on your preference. Sign in, and Delta will start syncing data to your selected Cloud service.
+
+**Why are all my games listed as "Conflicted" after turning on Syncing?**
+This means a save file for this game already exists in Dropbox or Google Drive. Since Delta doesn't know which save file you'd prefer to use, it marks the game as conflicted and turns off syncing, so the correct save file isn't accidentally saved over.
+
+**How can I un-conflict or resolve a game?**
+From the Syncing menu, tap the name of the conflicted game. From the new view that appears, you'll see the local save file for this game, as well as any that exist in Dropbox or Google Drive. Select either the local save file or one of the Cloud 
+save files to use on all your devices, then toggle the switch at the top on. This will sync the save file you selected to all your devices, and turn syncing back on for the game.
+
+**Can I enable/disable syncing for individual games?**
+Yes! From the Syncing menu, tap the name of the game you want to enable/disable Dropbox / Google Drive Sync for, then toggle the switch at the top of the new view.
+
+## Custom Controller Skins
+
+**How can I change skins?**
+From the main menu, tap the settings icon in the top left corner. Scroll down to the Controller Skins section, then tap one of the devices, depending on which skins you want to change. From the menu that appears, select either Portrait or Landscape, then tap the skin you want to use for the selected orientation.
+
+**How can I add more skins?**
+There are two ways to add skins to Delta:
+
+* Open a web browser (Ex. Safari, Chrome, etc.) on your iOS device, and go to any Delta skins website (such as GBA4iOSkins.com). Find the skin you want, and download it. Once it's downloaded, tap either "Open in Delta..." or "Open In..." then tap Delta, and it'll appear for you to select in the skin selection view.
+* Download a .gbaskin or .gbcskin file from a GBA4iOS skin website on your computer. Open iTunes with your iOS device plugged in, then click on your device in the top right corner. Click "Apps" at the top of the screen, then scroll to down to the "File Sharing" section. Click Delta, then drag in the skin you want to use.
+
+Note: In the future, the following methods will likely be available:
+* From the skin selection view, tap the plus button in the top right. A list of views will appear with previews of what they look like. Tap the skin you want, and it'll begin downloading to your device.
+
+**Can I change the controller skin opacity?**
+Yes! From the main menu, tap the gear in the top left corner. Scroll down to Controller Opacity, and move the slider to change how transparent the skins are. (Selected Skin has to support opacity for this to work.)
+
+**How can I make my own skins?**
+Follow the tutorial located [here](/rileytestut/DeltaCore/wiki/Skins) for the complete instructions on how to make your own custom skins!
+
+## Event Distribution
+
+Events are not available yet.
+
+**Notice: The Delta Emulator Team does not condone piracy.**
