@@ -19,9 +19,13 @@ Follow [@rileytestut](https://twitter.com/rileytestut/) and [@1carolinemoore](ht
 * Nintendo 64 (currently in development)
 
 ## [Delta FAQ](/rileytestut/DeltaCore/wiki/FAQ)
+All of the most frequently asked questions about Delta, answered.
 
 ## [Delta Inputs](/rileytestut/DeltaCore/wiki/Input)
+Ever wonder how many different ways you play your games?
 
 ## [Delta Cloud Syncing](/rileytestut/DeltaCore/wiki/Syncing)
+To keep you data, across all devices, secure.
 
 ## [Delta Controller Skins](/rileytestut/DeltaCore/wiki/Skins)
+To make your Delta experience as custom and as enjoyable as possible.
