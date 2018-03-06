@@ -79,4 +79,17 @@ If all you want to do is change the images of an existing skin or one of the "de
 
 **Mapping Buttons**
 
+Congratulations, if you have gotten this far in the tutorial, you know enough to make simple modifications of how a skin looks. However, skins offer more than just the ability to switch out images; they also give you full control over exactly where the buttons should go, how big they should be, and also where the game screen itself should be placed. Combining all of these, you can create very unique (read: strange) layouts for your skins, or maybe just make the game screen a bit smaller when in landscape mode. The point is, skins were designed to be flexible, and this section will show you just how to take advantage of everything!
+
+Now, let's take a look at the format of how each button is mapped. Open any button up, and you should see four or five items:
+
+• x 
+• y 
+• width 
+• height 
+• extendedEdges (certain button mappings in the default skins may not have this)
+
+The first four items define the exact location of the button in the image in pixels, with no padding around it. The extendedEdges item is something special that we use to add padding around the buttons to increase the touch area, but we'll look at that later.
+
+Everything on each skin is mapped in __points.__ On regular displays one point is one pixel but on retina displays, one point is actually four pixels; two pixels wide and two pixels tall. So even though the iPhone image is 640 x 480 pixels, everything should be mapped as if it were 320 x 240.
 
