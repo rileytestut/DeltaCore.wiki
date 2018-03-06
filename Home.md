@@ -1,9 +1,15 @@
 # Delta Emulator
 Delta Emulator is an iOS multi-system emulator written from the bottom up by Riley Testut, the lead developer of GBA4iOS. The emulator is currently in closed-beta and is undergoing thorough testing before its public release. There is no estimated day/month/year of release.
 
-Official website of [Delta Emulator](http://deltaemulator.com/).
+The actual emulators are not found in this framework because Delta was designed to be very modular. The emulation cores are then implemented into the user interface created by this main framework. The links to each separate repository can be found below:
 
-Follow [@rileytestut](https://twitter.com/rileytestut/) and [@1carolinemoore](https://twitter.com/1carolinemoore) for updates.
+* [GBCDeltaCore](rileytestut/GBCDeltaCore)
+* [GBADeltaCore](rileytestut/GBADeltaCore)
+* [SNESDeltaCore](rileytestut/SNESDeltaCore)
+
+This is the official website of [Delta Emulator](http://deltaemulator.com/). App downloads will likely be run from this website upon Delta’s public release.
+
+Follow [@rileytestut](https://twitter.com/rileytestut/) and [@1carolinemoore](https://twitter.com/1carolinemoore) for updates. Check out [Riley Testut’s Blog](rileytestut.com/blog/) for posts about delta.
 
 ## Currently Supported Systems
 * Game Boy
