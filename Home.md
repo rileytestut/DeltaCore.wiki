@@ -9,7 +9,7 @@ The actual emulators are not found in this framework because Delta was designed 
 
 Delta Emulator’s official website is [DeltaEmulator.com](http://deltaemulator.com/). App downloads will likely be run from this website upon Delta’s public release.
 
-Follow [@rileytestut](https://twitter.com/rileytestut/) and [@1carolinemoore](https://twitter.com/1carolinemoore) for updates. Check out [Riley Testut’s Blog](rileytestut.com/blog/) for posts about delta.
+Follow [@rileytestut](https://twitter.com/rileytestut/) and [@1carolinemoore](https://twitter.com/1carolinemoore) for updates. Check out [Riley Testut’s Blog](rileytestut.com/blog/) for posts about Delta.
 
 ## Currently Supported Systems
 * Game Boy
@@ -22,7 +22,7 @@ Follow [@rileytestut](https://twitter.com/rileytestut/) and [@1carolinemoore](ht
 All of the most frequently asked questions about Delta, answered.
 
 ## [Delta Inputs](/rileytestut/DeltaCore/wiki/Input)
-Ever wonder how many different ways you play your games?
+Ever wonder how many different ways you can play your games?
 
 ## [Delta Cloud Syncing](/rileytestut/DeltaCore/wiki/Syncing)
 To keep you data, across all devices, secure.
