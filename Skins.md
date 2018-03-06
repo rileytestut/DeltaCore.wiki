@@ -9,7 +9,7 @@ All delta skins are contained in (.deltaskin) files like Standard.deltaskin for 
 The info.json contains all the necessary information for a skin to function, excluding the images. This information includes:
 * Name
 * Indentifier
-* GameTypeIndentifier
+* GameTypeIdentifier
 * Image Names
 * Button Mappings
 * Whether landscape supports opacity
@@ -23,19 +23,58 @@ Open up the info.json file and you should see these five items.
 
 * name
 * indentifier
-* gameTypeIndentifier
+* gameTypeIdentifier
 * debug
 * representations
 
 In this section, we’ll focus on the first 4.
 
 **name**
+
 This item is rather self-explanatory, this is what the skin will be called within Delta’s skin selection menu. Replace the name with whatever you would like to name your skin an then save.
 
-**identifier**
-This is how GBA4iOS internally uses and stores skin files. To ensure that one skin doesn't overwrite another skin, each skin identifier should be unique. Apple recommends using the reverse-DNS format (com.[designer name].[skin name]) when making an app identifier, so we recommend doing the same for skin identifiers. For example, the default GBA4iOS skins have the identifier com.GBA4iOS.default.
+**identifier** (needs revision for accuracy)
 
-NOTE: You may be wondering why both the default GBA and default GBC skins have the same identifier, if that would mean one would overwrite the other. In actuality, the identifier only has to be unique for all of the same type of skin. This means a GBA skin and a GBC skin can have the same identifier but will be distinguished by the next item: the gameTypeIdentifier.
+This is how Delta internally uses and stores skin files. To ensure that one skin doesn't overwrite another skin, each skin identifier should be unique. For example, the default Delta skins have the identifier com.Delta.gba.standard.
 
+**gameTypeIdentifier** (needs revision for accuracy)
+
+This is how Delta further determines the compatibility of each skin and identifies it. Similar to the identifier, the goal is for each gameTypeIndentifier to be unique. Apple recommends using the reverse-DNS format (com.[designer name].[skin name]) when making an app identifier, so we recommend doing the same for skin identifiers. For example, the default Delta skins have the gameTypeIdentifier com.rileytestut.Delta.game.gba.
+
+**debug**
+
+This determines whether the skin should be displayed in “debug mode.” By default this is set to false, but when set to true, Delta will overlay red squares on top of where the buttons are mapped to. It’s recommended that you set this to true while making your skin, so that the buttons can nicely match up with the image.
+
+![Debug Mode Enabled](/rileytestut/)
+
+## Images
+
+Almost every time you create or modify a skin, you'll be changing the images that are displayed when actually using the skin. Luckily, changing the images is rather straightforward!
+
+Delta detects what orientations are supported in a skin by the presence of the portrait and landscape items in the info.json file. If you wanted to have a portrait-only skin, you'd need to delete the landscape item; similarly, if you wanted to have a landscape-only skin, you'd need to delete the portrait item. Of course, if you wanted to support both orientations, you don't need to delete either.
+
+It is suggested that you close all brackets (using the arrows found on the left side of the JSON editor) for the purpose of readability.
+
+On the info.json file, contained within “representations,” open up the device (iPad/iPhone) of your choice and the orientation of your choice (typically by clicking an arrow to the left of the name). Once opened up, you'll see three new items:
+
+* assets
+* items
+* mappingSize
+* extendedEdges
+* translucent
+
+For the purposes of this section, we will only focus on the **assets** and **translucent** items.
+
+**translucent**
+
+You can determine whether the orientation you're editing should support Delta's customizable opacity feature. Typically, only landscape skins that go on top of the game screen support this feature, but there's nothing stopping you from enabling it on other types of skins, or even disabling it for your own landscape overlay skin. To enable this feature, set the value to true. If you want to disable this feature, set it to false.
+
+**assets** (could use updated information)
+
+The assets section is used to load the controller skin images. It should be in this format "resizable" : "name_of_file" In the standard skins it looks like this  "resizable" : "iphone_landscape.pdf" and we __strongly__ recommend that you name your images in a similar naming convention. But you can change the names of your images to anything you want so long as each one is unique and your info.json file reflects that name.
+
+If all you want to do is change the images of an existing skin or one of the "default" templates, at this point you have all the necessary pieces to make your skin, and can skip to the Finishing the Skin section below to learn how to turn these files into an actual .deltaskin file. However, if you want to customize the button mapping for your skins, carry on into the next section, **Mapping Buttons.**
+
+**Mapping Buttons**
 
 
