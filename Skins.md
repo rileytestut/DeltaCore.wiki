@@ -83,11 +83,11 @@ Congratulations, if you have gotten this far in the tutorial, you know enough to
 
 Now, let's take a look at the format of how each button is mapped. Open any button up, and you should see four or five items:
 
-• x 
-• y 
-• width 
-• height 
-• extendedEdges (certain button mappings in the default skins may not have this)
+* x 
+* y 
+* width 
+* height 
+* extendedEdges (certain button mappings in the default skins may not have this)
 
 The first four items define the exact location of the button in the image in pixels, with no padding around it. The extendedEdges item is something special that we use to add padding around the buttons to increase the touch area, but we'll look at that later.
 
