@@ -143,29 +143,29 @@ Some skins (typically landscape skins) may choose to position the game screen th
 
 In addition to the extendedEdges item in each button mapping, there is also a orientation-specific extendedEdges item. Each extendedEdges item consists of four sub-items: top, bottom, left, and right. These four items "extend" the edge of a button in that direction by whatever value it has been set to. For example, the A button may have a mapping of:
 
-• x: 15 
-• y: 100 
-• width: 80 
-• height: 80
+* x: 15 
+* y: 100 
+* width: 80 
+* height: 80
 
 However, maybe the orientation-specific extendedEdges has a value of 10 in all directions. Now, the actual touch target of the A button would be:
 
-• x: 5 
-• y: 90 
-• width: 100 
-• height: 100
+* x: 5 
+* y: 90 
+* width: 100 
+* height: 100
 
 This has two benefits:
 
-1) It is easier to map buttons, since all you need to worry about is mapping the exact location of the button, and adding the padding later. 
-2) This allows padding to be added to the D-Pad and Menu button without messing up the internal calculations Delta uses for each button.
+1.  It is easier to map buttons, since all you need to worry about is mapping the exact location of the button, and adding the padding later. 
+2.  This allows padding to be added to the D-Pad and Menu button without messing up the internal calculations Delta uses for each button.
 
 Another reason to use extendedEdges is to ensure the touch targets of buttons near the edges of the screen actually extend to the edge. This is very important, because if you don't do this, it's easy for the user to tap near the edge of the screen but not perform any action due to the touch targets not extending far enough. To make this an easy fix, each button mapping also has its own extendedEdges item, which will overwrite the orientation-specific version if you enter a value for it. For example, let's take the A button example above. With the orientation-specific extendedEdges, you may notice that it is only 5 points away from the left edge of the screen. To get the best experience out of using your skin, you should make sure it extends all the way to the left edge. To do this, open up the a button mapping, and then open up its own extendedEdges. Once that's opened, set left to 5, and save. Now, the touch target of the A button will be:
 
-• x: 0 
-• y: 90 
-• width: 105 
-• height: 100
+* x: 0 
+* y: 90 
+* width: 105 
+* height: 100
 
 Good, it extends all the way to edge! Per-button extendedEdges can also be applied simply to tweak the extendedEdges of a button. For instance, typically Delta uses a global 7-point padding for every button on iPhones, but uses 15-points on the D-Pad, since the user is more likely to miss it due to moving their finger around more. Just remember, map all buttons exactly as they appear on the skin with no padding, and then use extendedEdges to add the padding later.
 
@@ -181,13 +181,13 @@ NOTE 2: When renaming the extension, make sure the extension actually changes. S
 
 Once you have your .deltaskin file, you need to import it into Delta. If you're working at your computer, generally the easiest way to do this is via iTunes. To import via iTunes, you can follow these instructions:
 
-1) Connect your iOS device to your computer. 
-2) Open iTunes. 
-3) Click on your device that appears in the top right corner. 
-4) Click the Apps tab near the top of the iTunes window. 
-5) Scroll down to File Sharing. 
-6) Click Delta, then drag the skin file into Delta Documents. 
-7) Launch Delta on your device, open Settings, and select the new skin you imported.
+1.  Connect your iOS device to your computer. 
+2.  Open iTunes. 
+3.  Click on your device that appears in the top right corner. 
+4.  Click the Apps tab near the top of the iTunes window. 
+5.  Scroll down to File Sharing. 
+6.  Click Delta, then drag the skin file into Delta Documents. 
+7.  Launch Delta on your device, open Settings, and select the new skin you imported.
 
 If you don't want to transfer through iTunes, you can always send it to your device via Email, iMessage, or via downloading through a web server. Once you receive it on your device, Open In... Delta, and then you can select the newly imported skin in Delta’s settings.
 
