@@ -22,7 +22,7 @@ Follow [@rileytestut](https://twitter.com/rileytestut/) and [@1carolinemoore](ht
 All of the most frequently asked questions about Delta, answered.
 
 ## [Delta Cheat Codes](/rileytestut/DeltaCore/wiki/Cheats)
-All the types of cheat codes allowed in Delta, all in one place.
+All the types of cheat codes allowed in Delta, outlined.
 
 ## [Delta Inputs](/rileytestut/DeltaCore/wiki/Input)
 Ever wonder how many different ways you can play your games?
