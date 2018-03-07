@@ -1,6 +1,6 @@
 # Delta Emulator Cheat Codes
 
-This page will outline the different types of cheat codes accepted, for what systems and their format. All codes used in Delta should be alphanumeric and follow the required format.
+This page will outline the different types of cheat codes accepted, for what systems and their format. All codes used in Delta should be alphanumeric and follow the required format. All “Master Codes” should automatically be implemented by Delta, if this doesn’t work with codes that have been proved to work on other emulators, please submit an [issue.](/rileytestut/DeltaCore/issues)
 
 ## Game Boy Color / Game Boy
 
