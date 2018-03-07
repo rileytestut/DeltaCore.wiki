@@ -1,4 +1,4 @@
-Warning: Page still under construction
+Warning: Page still under construction, @rileytestut this will need some major proofreading. Most is copied from the gba4ios tutorial, some of it is edited to my own knowledge of the updated skin system. It also lacks info for the iPad skins.
 
 # Delta Custom Skins
 
@@ -169,3 +169,26 @@ Another reason to use extendedEdges is to ensure the touch targets of buttons ne
 
 Good, it extends all the way to edge! Per-button extendedEdges can also be applied simply to tweak the extendedEdges of a button. For instance, typically Delta uses a global 7-point padding for every button on iPhones, but uses 15-points on the D-Pad, since the user is more likely to miss it due to moving their finger around more. Just remember, map all buttons exactly as they appear on the skin with no padding, and then use extendedEdges to add the padding later.
 
+## Finishing the Skin
+
+At this point, you have everything you need to convert the files into a skin file you can start using in Delta! Now, the last thing to do is to actually import it into Delta, which thankfully is the easiest part.
+
+Every .deltaskim file is just a zip file with the .zip extension renamed. That means, to turn your files into a skin file, all you need to do is compress all the individual files into one zip file and rename the extension .deltaskin. Something important to remember: because GBA skins have all the buttons required by GBC games, GBA skins can be used for both GBA and GBC games. However, because GBC skins lack L and R buttons, they can only be used for GBC games.
+
+NOTE 1: When compressing the files, make sure to compress the files themselves, and not the containing folder. If you zip the folder and not the files directly, GBA4iOS will not extract the files correctly upon import, which will prevent the skin file from being used.
+
+NOTE 2: When renaming the extension, make sure the extension actually changes. Sometimes, the file may look like its extension was changed, but the computer might have (invisibly) added the extension back on the end of the filename. On a Mac, the best way to ensure the extension changes properly is to right-click the file, click Get Info, and then change the extension there.
+
+Once you have your .deltaskin file, you need to import it into Delta. If you're working at your computer, generally the easiest way to do this is via iTunes. To import via iTunes, you can follow these instructions:
+
+1) Connect your iOS device to your computer. 
+2) Open iTunes. 
+3) Click on your device that appears in the top right corner. 
+4) Click the Apps tab near the top of the iTunes window. 
+5) Scroll down to File Sharing. 
+6) Click Delta, then drag the skin file into Delta Documents. 
+7) Launch Delta on your device, open Settings, and select the new skin you imported.
+
+If you don't want to transfer through iTunes, you can always send it to your device via Email, iMessage, or via downloading through a web server. Once you receive it on your device, Open In... Delta, and then you can select the newly imported skin in Delta’s settings.
+
+Once you've imported your custom skin, the last step is to start a game of your choice, and start playing with your creation. Congrats, you worked hard for it!
