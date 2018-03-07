@@ -1,6 +1,6 @@
 # Delta Emulator Cheat Codes
 
-This page will outline the different types of cheat codes accepted, for what systems and their format.
+This page will outline the different types of cheat codes accepted, for what systems and their format. All codes used in Delta should be alphanumeric and follow the required format.
 
 ## Game Boy Color / Game Boy
 
@@ -28,4 +28,12 @@ This page will outline the different types of cheat codes accepted, for what sys
 * Format is XXXXXXXX YYYY.
 
 ## Super Nintendo Entertainment System
+
+**Game Genie**
+
+* Format is XXXX YYYY
+
+**Pro-Action Replay**
+
+* Format is XXXXXXXX.
 
