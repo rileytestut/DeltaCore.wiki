@@ -6,7 +6,7 @@ Delta Emulator Controllers were designed with the purpose of allowing custom ski
 
 ## Skin Basics
 
-All delta skins are contained in (.deltaskin) files like Standard.deltaskin for example. These are actually just (.zip) files with the extension renamed. So if you if change the extension name back to (.zip) you can now access the files contained within. These files should include images of different sizes and orientations and a the info.json file.
+All delta skins are contained in .deltaskin files like Standard.deltaskin for example. These are actually just .zip files with the extension renamed. So if you if change the extension name back to .zip you can now access the files contained within. These files should include images of different sizes and orientations and a the info.json file.
 
 The info.json contains all the necessary information for a skin to function, excluding the images. This information includes:
 * Name
@@ -35,13 +35,13 @@ In this section, we’ll focus on the first 4.
 
 This item is rather self-explanatory, this is what the skin will be called within Delta’s skin selection menu. Replace the name with whatever you would like to name your skin an then save.
 
-**identifier** (needs revision for accuracy)
+**identifier**
 
 This is how Delta internally uses and stores skin files. To ensure that one skin doesn't overwrite another skin, each skin identifier should be unique. For example, the default Delta skins have the identifier com.Delta.gba.standard.
 
-**gameTypeIdentifier** (needs revision for accuracy)
+**gameTypeIdentifier**
 
-This is how Delta further determines the compatibility of each skin and identifies it. Similar to the identifier, the goal is for each gameTypeIndentifier to be unique. Apple recommends using the reverse-DNS format (com.[designer name].[skin name]) when making an app identifier, so we recommend doing the same for skin identifiers. For example, the default Delta skins have the gameTypeIdentifier com.rileytestut.Delta.game.gba.
+This is how Delta further determines the compatibility of each skin and identifies it. Similar to the identifier, the goal is for each gameTypeIndentifier to be unique. Apple recommends using the reverse-DNS format (com.[designer name].[skin name]) when making an app identifier, so we recommend a similar format for skin identifiers. For example, the default Delta skins have the gameTypeIdentifier com.rileytestut.Delta.game.gba.
 
 **debug**
 
