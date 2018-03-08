@@ -31,4 +31,4 @@ Just like with MFi Controllers, Delta will define a default mapping of keyboard 
 
 ## Conclusion
 
-Delta will ship with these three forms of input, however we hope to add additional forms in the future, such as using other nearby iOS devices. Until then, these input methods should be more than sufficient for practically any type of game imaginable, and we can’t wait for you to try them out!
+Delta will ship with these three forms of input, however we hope to add additional forms in the future, such as using other nearby iOS devices. (Ever thought of using your iPhone to control your iPad?) Until then, these input methods should be more than sufficient for practically any type of game imaginable, and we can’t wait for you to try them out!
