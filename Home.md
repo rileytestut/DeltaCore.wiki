@@ -18,7 +18,7 @@ Follow [@rileytestut](https://twitter.com/rileytestut/) and [@1carolinemoore](ht
 * Super Nintendo Entertainment System
 * Nintendo 64 (currently in development)
 
-## Future systems may include
+## Future Systems May Include
 * Nintendo Entertainment System
 * GameCube
 * Nintendo DS
