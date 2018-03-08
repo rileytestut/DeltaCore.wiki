@@ -5,7 +5,7 @@
 Unlike other iOS apps, you cannot install Delta from the app store. As of right now, there is not currently a method for installing Delta while it is in closed beta.
 
 **What devices are supported?**
-Delta supports all device iOS 10+, including the iPhone X! In its current state, Delta does not have full iPad support (its letterboxed), but it is coming soon!
+Delta supports all device iOS 10 and up, including the iPhone X! In its current state, Delta does not have full iPad support (it’s letterboxed), but it is coming soon!
 
 ## Usage
 
