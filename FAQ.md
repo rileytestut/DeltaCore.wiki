@@ -15,7 +15,7 @@ There are currently 2 ways to add games to Delta:
 2. Download the game you want to play on your computer. Open iTunes with your iOS device plugged in, then click on your device in the top right corner. Click "Apps" at the top of the screen, then scroll to down to the "File Sharing" section. Click Delta, then drag in the games you want to play.
 
 Note: In the future there will likely be these additional methods:
-* Tap the plus button in the top right corner of the main screen to launch the in-app web browser. Open the ROM website of your choice, then find the game you want to download. Begin the download, and it'll automatically appear for you to play when it's done.
+* Tap the plus button in the top right corner of the main screen to launch the in-app web browser. Go to the place where you normally get your ROMs, then find the game you want to download. Begin the download, and it'll automatically appear for you to play when it's done.
 * If you already have ROMs for Delta in Google Drive (as a part of the [Cloud Syncing Feature](/rileytestut/DeltaCore/wiki/Syncing)): Tap on the setting button in top left corner of the main screen, then scroll down and activate Google Drive ROM syncing on your device. Both the ROMs and saves you may have should begin to download automatically. It is not yet clear _exactly_ how this feature will work.
 
 **How do I delete games from Delta?**
