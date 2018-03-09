@@ -1,3 +1,5 @@
+# Delta Cloud Syncing
+
 Delta will support syncing data between all your devices, so you will be able to resume any progress made on another device completely seamlessly.
 
 I’ve divided this page into two main sections, user-facing features and the actual implementation, read whichever parts you are most interested in.
