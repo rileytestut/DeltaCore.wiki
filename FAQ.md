@@ -22,18 +22,18 @@ Note: In the future there will likely be these additional methods:
 Simply long-press the image of the ROM you want to delete, press the delete button and confirm any additional dialogue that pops up. Any save data that you have in Dropbox or Google Drive will _not_ be deleted.
 
 **Can I transfer files between my device and my computer?**
-Yes, but only save files (.sav), not save states or cheats. Open iTunes with your iOS device plugged in, then click on your device in the top right corner. Click "Apps" at the top of the screen, then scroll to down to the "File Sharing" section. Click Delta, and now you can drag saves in or out.
+Yes, save files (.sav), ROMs, save states and cheats can be transferred. Open iTunes with your iOS device plugged in, then click on your device in the top right corner. Click "Apps" at the top of the screen, then scroll to down to the "File Sharing" section. Click Delta, and now you can drag the folder to your computer. Inside the folder is all of your data.
 
-**If I delete Delta, will I lose my data?** 
-Yes. If the app no longer opens, copy your ROMs and save files to your computer so they are not lost, then you can try reinstalling the app and dragging your data back in. However, even if you do delete the app from your phone, your data in Dropbox or Google Drive will be safe.
+**If I delete Delta, will I lose my data?**
+Yes. If the app no longer opens, copy your ROMs and save files to your computer so they are not lost, then you can try reinstalling the app and dragging your data back in. However, even if you do delete the app from your phone, your data in Dropbox or Google Drive will be safe and able to sync when you get Delta reinstalled.
 
 ## General Features
 
 **How can I enable Fast-Forward?**
-While playing a game, tap the Menu button, then tap the "Fast Forward" icon (two arrows pointed right). Or, if you have an MFi controller connected to your device, you can configure one of the buttons to fast forward whenever it is held down.
+While playing a game, tap the Menu button, then tap the "Fast Forward" icon (two triangles pointed right). Or, if you have an MFi controller connected to your device, you can configure one of the buttons to fast forward whenever it is held down.
 
 **How do I sustain a button?**
-While playing a game, tap the Menu button, then tap the "Sustain Button" icon. Or, if you have an MFi controller connected to your device, you can configure one of the buttons to enter sustain button mode whenever it is held down. Once you have done this, either tap the button you want to remain pressed, or press anywhere there isn't a button to cancel or un-sustain a previously sustained button.
+While playing a game, tap the Menu button, then tap the "Sustain Button" icon. This will bring up the controller so you can choose which button to sustain. Or, if you have an MFi controller connected to your device, you can configure one of the buttons to enter sustain button mode whenever it is held down. Once you have done this, either tap the button you want to remain pressed, or press anywhere there isn't a button to cancel or un-sustain a previously sustained button.
 
 **Can I link two devices with Delta running over WiFi/Bluetooth so I can trade Pokemon/battle/whatever else requires two GBAs?**
 Not yet, but you can transfer the saves to your computer and link them together using a program such as [VBA-Link](http://www.vbalink.info/download-gba-emulator.htm). This feature may be coming to Delta eventually! 🤞
