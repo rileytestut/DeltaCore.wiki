@@ -29,13 +29,13 @@ Follow [@rileytestut](https://twitter.com/rileytestut/) and [@1carolinemoore](ht
 All of the most frequently asked questions about Delta, answered.
 
 ## [Delta Cheat Codes](/rileytestut/DeltaCore/wiki/Cheats)
-All the types of cheat codes allowed in Delta, outlined.
+All the types of cheat code formats allowed in Delta.
 
 ## [Delta Inputs](/rileytestut/DeltaCore/wiki/Input)
 Ever wonder how many different ways you can play your games?
 
 ## [Delta Cloud Syncing](/rileytestut/DeltaCore/wiki/Syncing)
-To keep you data, across all devices, secure.
+To keep your data, across all devices, secure.
 
 ## [Delta Controller Skins](/rileytestut/DeltaCore/wiki/Skins)
 To make your Delta experience as custom and as enjoyable as possible.
