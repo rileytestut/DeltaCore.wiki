@@ -9,7 +9,7 @@ The actual emulators are not found in this framework because Delta was designed 
 
 Delta Emulator’s official website is [DeltaEmulator.com](http://deltaemulator.com/). App downloads will likely be run from this website upon Delta’s public release.
 
-Follow [@rileytestut](https://twitter.com/rileytestut/) and [@1carolinemoore](https://twitter.com/1carolinemoore) for updates. Check out [Riley Testut’s Blog](/rileytestut/rileytestut.github.io/blog) for previous posts about Delta.
+Follow [@rileytestut](https://twitter.com/rileytestut/) and [@1carolinemoore](https://twitter.com/1carolinemoore) for updates. Check out [Riley Testut’s Blog](https://rileytestut.com) for previous posts about Delta.
 
 ## Currently Supported Systems
 * Game Boy
