@@ -22,7 +22,7 @@ Note: In the future there will likely be these additional methods:
 Simply long-press the image of the ROM you want to delete, press the delete button and confirm any additional dialogue that pops up. Any save data that you have in Dropbox or Google Drive will _not_ be deleted.
 
 **Can I transfer files between my device and my computer?**
-Yes, save files (.sav), ROMs, save states and cheats can be transferred. Open iTunes with your iOS device plugged in, then click on your device in the top right corner. Click "Apps" at the top of the screen, then scroll to down to the "File Sharing" section. Click Delta, and now you can drag the folder to your computer. Inside the folder is all of your data.
+Yes, save files (.sav), ROMs, save states and cheats can be transferred. However, only save files and ROMs will work with other emulators as Delta save states and cheat files are only compatible with Delta. Open iTunes with your iOS device plugged in, then click on your device in the top right corner. Click "Apps" at the top of the screen, then scroll to down to the "File Sharing" section. Click Delta, and now you can drag the “Database” folder to your computer. Inside the folder is all of your data.
 
 **If I delete Delta, will I lose my data?**
 Yes. If the app no longer opens, copy your ROMs and save files to your computer so they are not lost, then you can try reinstalling the app and dragging your data back in. However, even if you do delete the app from your phone, your data in Dropbox or Google Drive will be safe and able to sync when you get Delta reinstalled.
@@ -40,8 +40,8 @@ Not yet, but you can transfer the saves to your computer and link them together 
 
 ## Save States
 
-**How can I save a save state?**
-While playing a game, tap the Menu button, then tap "Save State". From the menu that appears, you can tap on a "General" save state to overwrite it, or tap the plus button in the top left to create a new save state. A snapshot of your game and a time signature will be used to help identify the save state.
+**How can I create a save state?**
+While playing a game, tap the Menu button, then tap "Save State". From the menu that appears, you can tap on a "General" save state to overwrite it, or tap the plus button in the top left to create a new save state. A snapshot of your game and a time signature will be used to help identify the save state. Please note that locked save states cannot be overridden.
 
 **How can I load a save state?**
 While playing a game, tap the Menu button, then tap "Load State". Tap the save state you want to load, and the game will resume from that point. You can also load the latest save state by force touching on a game, and then swiping up. If you want to choose a specific state, you can long press on the game, tap “Save States” and then select the state you wish to load. 
@@ -85,7 +85,7 @@ Yes! From the Syncing menu, tap the name of the game you want to enable/disable 
 ## Custom Controller Skins
 
 **How can I change skins?**
-From the main menu, tap the settings icon in the top left corner. Scroll down to the Controller Skins section, then tap one of the devices, depending on which skins you want to change. From the menu that appears, select either Portrait or Landscape, then tap the skin you want to use for the selected orientation.
+From the main menu, tap the settings icon in the top left corner. Scroll down to the Controller Skins section, then tap one of the devices, depending on which skins you want to change. From the menu that appears, select either Portrait or Landscape, then tap the skin you want to use for the selected orientation. You can switch skins at any time.
 
 **How can I add more skins?**
 There are two ways to add skins to Delta:
