@@ -1,4 +1,4 @@
-# Delta Emulator Cheat Codes
+# Delta Cheat Codes
 
 This page will outline the different types of cheat codes accepted, for what systems and their format. All codes used in Delta should be alphanumeric and follow the required format. All “Master Codes” should automatically be implemented by Delta. iIf you have a code that has been _proved_ to work on other emulators, please check to see if an issue has already been submitted, if not, you should submit a new [issue.](/rileytestut/DeltaCore/issues)
 
