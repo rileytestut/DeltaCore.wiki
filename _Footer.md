@@ -1,0 +1,1 @@
+Notice: The Delta Emulator Team does not condone piracy. Downloading ROMs off the internet is illegal and thus we strongly encourage you to buy and dump your own games. To prevent legal issues, this includes gray areas like downloading games which you purchased earlier.
