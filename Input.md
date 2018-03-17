@@ -9,7 +9,7 @@ When playing games in Delta, there will be three primary ways to control the gam
 
 Delta will support customizable controller skins, which will handle touches and convert them to game inputs. By default, Delta will include standard controller skins for each supported game system, beautifully designed by talented [Caroline Moore](https://twitter.com/1carolinemoore?lang=en), that mimic the look and feel of that system’s controls, such as this controller skin for SNES games:
 
-![SNES Controller Skin](https://github.com/rileytestut/indigo/blob/gh-pages/assets/images/posts/delta/snes_controller_skin.png)
+<p style=“text-align: center;”> ![SNES Controller Skin](https://github.com/rileytestut/indigo/blob/gh-pages/assets/images/posts/delta/snes_controller_skin.png) <p>
 
 However, you are not limited to these standard controller skins. Additional controller skins can be easily created by others and downloaded from Safari, allowing anyone to design and share their own controller skins with the world. The tutorial can be found [here.](/rileytestut/DeltaCore/wiki/Skins)
 
@@ -21,7 +21,7 @@ However, the buttons on MFi controllers don't exactly match up with any of Delta
 
 Of course, these default input mappings may not work well for you or the games you're playing, so you are able to create your own input mappings to change _any_ controller input to the game input of your choice. Additionally, you'll even be able to map controller inputs to certain Delta features such as Fast Forwarding or Save States for even more convenience!
 
-![Input Mapping](https://github.com/rileytestut/indigo/blob/gh-pages/assets/images/posts/delta/input_mapping.png)
+<p style=“text-align: center;”> ![Input Mapping](https://github.com/rileytestut/indigo/blob/gh-pages/assets/images/posts/delta/input_mapping.png) <p>
 
 ## External Keyboard
 
