@@ -9,7 +9,7 @@ I’ve divided this page into two main sections, user-facing features and the ac
 Whenever you save your game or add/delete save states or cheats, the data will by synced to your other devices in the background. The goal is for this process to be fully automatic, but allow for some control when necessary.
 
 <p align="center">
-    <img src=“https://github.com/rileytestut/indigo/blob/gh-pages/assets/images/posts/features/dropbox_sync_overview.png"/>
+    <img src="https://github.com/rileytestut/indigo/blob/gh-pages/assets/images/posts/features/dropbox_sync_overview.png"/>
 </p>
 
 <!-- ![Dropbox Sync Overview](https://github.com/rileytestut/indigo/blob/gh-pages/assets/images/posts/features/dropbox_sync_overview.png) -->
@@ -45,7 +45,7 @@ Just like with GBA4iOS, data integrity is the #1 priority for syncing. As a resu
 I’m very happy that in the 4 years since GBA4iOS, I have yet to hear a story about how someone lost their data due to a bug in the syncing logic. I truly believe this is because of the very conservative approach taken by GBA4iOS when making conflict resolution decisions, and I aim for Delta to be just as reliable as GBA4iOS.
 
 <p align="center">
-    <img src=“https://github.com/rileytestut/indigo/blob/gh-pages/assets/images/posts/features/dropbox_sync_detail.png"/>
+    <img src="https://github.com/rileytestut/indigo/blob/gh-pages/assets/images/posts/features/dropbox_sync_detail.png"/>
 </p>
 
 <!-- ![Dropbox Sync Conflict Resolution](https://github.com/rileytestut/indigo/blob/gh-pages/assets/images/posts/features/dropbox_sync_detail.png) -->
