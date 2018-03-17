@@ -9,9 +9,7 @@ When playing games in Delta, there will be three primary ways to control the gam
 
 Delta will support customizable controller skins, which will handle touches and convert them to game inputs. By default, Delta will include standard controller skins for each supported game system, beautifully designed by talented [Caroline Moore](https://twitter.com/1carolinemoore?lang=en), that mimic the look and feel of that system’s controls, such as this controller skin for SNES games:
 
-<p align=“center”>
-<img src=“https://github.com/rileytestut/indigo/blob/gh-pages/assets/images/posts/delta/snes_controller_skin.png?raw=true” alt=“SNES Controller Skin”/>
-</p>
+![SNES Controller Skin](https://github.com/rileytestut/indigo/blob/gh-pages/assets/images/posts/delta/snes_controller_skin.png)
 
 However, you are not limited to these standard controller skins. Additional controller skins can be easily created by others and downloaded from Safari, allowing anyone to design and share their own controller skins with the world. The tutorial can be found [here.](/rileytestut/DeltaCore/wiki/Skins)
 
@@ -22,10 +20,6 @@ While controller skins serve as a beautiful way to play games, some games requir
 However, the buttons on MFi controllers don't exactly match up with any of Delta's emulated systems. For instance, GBC games have A, B, Start and Select buttons, whereas MFi controllers have A, B, X, Y buttons, but no Start and Select. To compensate for this, Delta will have a default input mapping for each system that we felt was as convenient as possible (such as in this case, mapping the MFi controllers X and Y buttons to GBC's Select and Start inputs, respectively). 
 
 Of course, these default input mappings may not work well for you or the games you're playing, so you are able to create your own input mappings to change _any_ controller input to the game input of your choice. Additionally, you'll even be able to map controller inputs to certain Delta features such as Fast Forwarding or Save States for even more convenience!
-
-<p align=“center”>
-<img src=“https://github.com/rileytestut/indigo/blob/gh-pages/assets/images/posts/delta/input_mapping.png?raw=true” alt=“Input Mapping”/>
-</p>
 
 ![Input Mapping](https://github.com/rileytestut/indigo/blob/gh-pages/assets/images/posts/delta/input_mapping.png)
 
