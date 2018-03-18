@@ -80,7 +80,13 @@ This means a save file for this game already exists in Dropbox or Google Drive. 
 From the Syncing menu, tap the name of the conflicted game. From the new view that appears, you'll see the local save file for this game, as well as any that exist in Dropbox or Google Drive. Select either the local save file or one of the Cloud save files to use on all your devices, then toggle the switch at the top on. This will sync the save file you selected to all your devices, and turn syncing back on for the game.
 
 **Can I enable/disable syncing for individual games?**
-Yes! From the Syncing menu, tap the name of the game you want to enable/disable Dropbox / Google Drive Sync for, then toggle the switch at the top of the new view.
+Yes! From the Syncing menu, tap the name of the game you want to enable/disable syncing for, then toggle the switch at the top of the new view.
+
+**Can I sync to multiple cloud services?**
+At the moment, no. But if you really want the ability to do this, it may be added in the future.
+
+**I accidentally chose the wrong save file to sync on a conflicted game, how can I restore the other save file?**
+In the Syncing menu, find the game you wish to revert to an older save file on. You can then pull up a list of previous saves and select one of them to sync with. It is not yet _exactly_ certain how this feature will work.
 
 ## Custom Controller Skins
 
