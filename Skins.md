@@ -1,4 +1,5 @@
-Warning: Page still under construction, @rileytestut this will need some major proofreading. Most is copied from the gba4ios tutorial, some of it is edited to my own knowledge of the updated skin system. It also lacks info for the iPad skins.
+# Warning: Tutorial still under construction
+This will need some major proofreading. Most of the content is copied from the gba4ios tutorial, some of it is edited to my own knowledge of the updated skin system. It also lacks info for the iPad skins, I figured it would be better to add that later
 
 # Delta Custom Skins
 
