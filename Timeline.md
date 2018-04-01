@@ -5,6 +5,8 @@ In the very beginning of Delta’s known existence, we first found it in the GBA
 
 Embed video here.
 
+<blockquote class="twitter-tweet"><p lang="en" dir="ltr">And the Beta Testers Are... <a href="https://t.co/FvJmVRJWhY">https://t.co/FvJmVRJWhY</a></p>&mdash; Riles 🤷‍♂️ (@rileytestut) <a href="https://twitter.com/rileytestut/status/810948506269650944?ref_src=twsrc%5Etfw">December 19, 2016</a></blockquote>
+
 When the beta was first released in December 2016, Twitter exploded with praise for the beta, from several different countries.
 
 <blockquote class="twitter-tweet"><p lang="en" dir="ltr">Finally getting to play Delta. <a href="https://twitter.com/rileytestut?ref_src=twsrc%5Etfw">@rileytestut</a> I must say. Everything I loved about GBA4iOS just got 9001X better. <a href="https://t.co/9urCRTRlnb">pic.twitter.com/9urCRTRlnb</a></p>&mdash; Tyler Livingston (@The120thWhisper) <a href="https://twitter.com/The120thWhisper/status/811637388355272706?ref_src=twsrc%5Etfw">December 21, 2016</a></blockquote>
@@ -24,4 +26,3 @@ When the beta was first released in December 2016, Twitter exploded with praise 
 <blockquote class="twitter-tweet"><p lang="en" dir="ltr">B5 focuses on under the hood changes (to support external controllers + eventually keyboards), but some new features such as game search! <a href="https://t.co/iKSCY2zf21">pic.twitter.com/iKSCY2zf21</a></p>&mdash; Riles 🤷‍♂️ (@rileytestut) <a href="https://twitter.com/rileytestut/status/920030938674839552?ref_src=twsrc%5Etfw">October 16, 2017</a></blockquote>
 
 <blockquote class="twitter-tweet"><p lang="en" dir="ltr">FINALLY finished Delta beta 6. What started as a small update to add iPhone X support ended up containing *lots* of fixes and improvements that have been on the todo list for a while 🎉 <a href="https://t.co/mlVavoTL5b">pic.twitter.com/mlVavoTL5b</a></p>&mdash; Riles 🤷‍♂️ (@rileytestut) <a href="https://twitter.com/rileytestut/status/949013726161752064?ref_src=twsrc%5Etfw">January 4, 2018</a></blockquote>
-
