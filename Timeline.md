@@ -7,6 +7,15 @@ Embed video here.
 
 When the beta was first released in December 2016, Twitter exploded with praise for the beta, from several different countries.
 
-
+<blockquote class="twitter-tweet"><p lang="en" dir="ltr">Finally getting to play Delta. <a href="https://twitter.com/rileytestut?ref_src=twsrc%5Etfw">@rileytestut</a> I must say. Everything I loved about GBA4iOS just got 9001X better. <a href="https://t.co/9urCRTRlnb">pic.twitter.com/9urCRTRlnb</a></p>&mdash; Tyler Livingston (@The120thWhisper) <a href="https://twitter.com/The120thWhisper/status/811637388355272706?ref_src=twsrc%5Etfw">December 21, 2016</a></blockquote>
 
 <blockquote class="twitter-tweet"><p lang="cs" dir="ltr">Naplno testuji emulátor Delta od <a href="https://twitter.com/rileytestut?ref_src=twsrc%5Etfw">@rileytestut</a> Tohle je panečku retro Mário a na sedmičce podporuje i Taptic Engine více brzy na <a href="https://twitter.com/Jablickar?ref_src=twsrc%5Etfw">@Jablickar</a> <a href="https://t.co/26WEfpqQA2">pic.twitter.com/26WEfpqQA2</a></p>&mdash; Filip Brož (@Broz1k) <a href="https://twitter.com/Broz1k/status/811633517595652096?ref_src=twsrc%5Etfw">December 21, 2016</a></blockquote>
+
+
+
+<blockquote class="twitter-tweet"><p lang="et" dir="ltr">Beta 4...soon 👀 <a href="https://twitter.com/hashtag/delta?src=hash&amp;ref_src=twsrc%5Etfw">#delta</a> <a href="https://t.co/6afsXl5W7K">pic.twitter.com/6afsXl5W7K</a></p>&mdash; Caroline Moore (@1CarolineMoore) <a href="https://twitter.com/1CarolineMoore/status/851929672065572864?ref_src=twsrc%5Etfw">April 11, 2017</a></blockquote>
+
+<blockquote class="twitter-tweet"><p lang="en" dir="ltr">Surprise! Press beta testers check your inboxes; Delta beta 4 has arrived with Game Boy (Color) support 🎉 <a href="https://t.co/MspprUEEHw">pic.twitter.com/MspprUEEHw</a></p>&mdash; Riles 🤷‍♂️ (@rileytestut) <a href="https://twitter.com/rileytestut/status/859778138225614848?ref_src=twsrc%5Etfw">May 3, 2017</a></blockquote>
+
+<blockquote class="twitter-tweet"><p lang="en" dir="ltr">Playing the best Zelda game ever made on the go is pretty great…and I’m not talking about Breath of the Wild 😉 <a href="https://t.co/jbNwRc8nDE">https://t.co/jbNwRc8nDE</a></p>&mdash; Riles 🤷‍♂️ (@rileytestut) <a href="https://twitter.com/rileytestut/status/881552932352741377?ref_src=twsrc%5Etfw">July 2, 2017</a></blockquote>
+
