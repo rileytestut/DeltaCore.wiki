@@ -19,3 +19,9 @@ When the beta was first released in December 2016, Twitter exploded with praise 
 
 <blockquote class="twitter-tweet"><p lang="en" dir="ltr">Playing the best Zelda game ever made on the go is pretty great…and I’m not talking about Breath of the Wild 😉 <a href="https://t.co/jbNwRc8nDE">https://t.co/jbNwRc8nDE</a></p>&mdash; Riles 🤷‍♂️ (@rileytestut) <a href="https://twitter.com/rileytestut/status/881552932352741377?ref_src=twsrc%5Etfw">July 2, 2017</a></blockquote>
 
+<blockquote class="twitter-tweet"><p lang="en" dir="ltr">Delta core frameworks are now open source! <a href="https://t.co/uj1ijuWvZ9">https://t.co/uj1ijuWvZ9</a> <a href="https://t.co/XccPyHNpgp">https://t.co/XccPyHNpgp</a> <a href="https://t.co/gQ3GxUixPU">https://t.co/gQ3GxUixPU</a> <a href="https://t.co/ZjxKZ5JGem">https://t.co/ZjxKZ5JGem</a></p>&mdash; Riles 🤷‍♂️ (@rileytestut) <a href="https://twitter.com/rileytestut/status/908446178928234496?ref_src=twsrc%5Etfw">September 14, 2017</a></blockquote>
+
+<blockquote class="twitter-tweet"><p lang="en" dir="ltr">B5 focuses on under the hood changes (to support external controllers + eventually keyboards), but some new features such as game search! <a href="https://t.co/iKSCY2zf21">pic.twitter.com/iKSCY2zf21</a></p>&mdash; Riles 🤷‍♂️ (@rileytestut) <a href="https://twitter.com/rileytestut/status/920030938674839552?ref_src=twsrc%5Etfw">October 16, 2017</a></blockquote>
+
+<blockquote class="twitter-tweet"><p lang="en" dir="ltr">FINALLY finished Delta beta 6. What started as a small update to add iPhone X support ended up containing *lots* of fixes and improvements that have been on the todo list for a while 🎉 <a href="https://t.co/mlVavoTL5b">pic.twitter.com/mlVavoTL5b</a></p>&mdash; Riles 🤷‍♂️ (@rileytestut) <a href="https://twitter.com/rileytestut/status/949013726161752064?ref_src=twsrc%5Etfw">January 4, 2018</a></blockquote>
+
