@@ -1,9 +1,11 @@
 # Delta Emulator History & Timeline
-The history of Delta Emulator, written in snippets from across the internet.
+### _The history of Delta Emulator, written in snippets from across the internet._
 
 In the very beginning of Delta’s known existence, we first found it in the GBA4iOS 2 year anniversary video.
 
-Embed video here.
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/vOSvWpXydu0/0.jpg)](https://www.youtube.com/watch?v=vOSvWpXydu0)
+
+It was discovered that within the video, a clip of the SNES game Chrono Trigger was used, hinting towards what Delta might be. It was also discovered that the ending melody in the last seconds of the video, a slowed down version of The Forest Maze from Super Mario RPG (SNES) was played. Of course, it was all speculation until Riley Testut released the teaser homepage of Delta, [deltaemulator.com](http://deltaemulator.com), which featured images of GBC, GBA, SNES and N64. He quickly started to receive Beta applications.
 
 <blockquote class="twitter-tweet"><p lang="en" dir="ltr">And the Beta Testers Are... <a href="https://t.co/FvJmVRJWhY">https://t.co/FvJmVRJWhY</a></p>&mdash; Riles 🤷‍♂️ (@rileytestut) <a href="https://twitter.com/rileytestut/status/810948506269650944?ref_src=twsrc%5Etfw">December 19, 2016</a></blockquote>
 
@@ -13,7 +15,7 @@ When the beta was first released in December 2016, Twitter exploded with praise 
 
 <blockquote class="twitter-tweet"><p lang="cs" dir="ltr">Naplno testuji emulátor Delta od <a href="https://twitter.com/rileytestut?ref_src=twsrc%5Etfw">@rileytestut</a> Tohle je panečku retro Mário a na sedmičce podporuje i Taptic Engine více brzy na <a href="https://twitter.com/Jablickar?ref_src=twsrc%5Etfw">@Jablickar</a> <a href="https://t.co/26WEfpqQA2">pic.twitter.com/26WEfpqQA2</a></p>&mdash; Filip Brož (@Broz1k) <a href="https://twitter.com/Broz1k/status/811633517595652096?ref_src=twsrc%5Etfw">December 21, 2016</a></blockquote>
 
-
+The first beta was "butter smooth" and well received by all who were in the beta. Several of the beta testers considered it one of their favorite christmas presents.
 
 <blockquote class="twitter-tweet"><p lang="et" dir="ltr">Beta 4...soon 👀 <a href="https://twitter.com/hashtag/delta?src=hash&amp;ref_src=twsrc%5Etfw">#delta</a> <a href="https://t.co/6afsXl5W7K">pic.twitter.com/6afsXl5W7K</a></p>&mdash; Caroline Moore (@1CarolineMoore) <a href="https://twitter.com/1CarolineMoore/status/851929672065572864?ref_src=twsrc%5Etfw">April 11, 2017</a></blockquote>
 
