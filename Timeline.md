@@ -23,7 +23,7 @@ The first beta was "butter smooth" and well received by all who were in the beta
 
 <blockquote class="twitter-tweet"><p lang="en" dir="ltr">Playing the best Zelda game ever made on the go is pretty great…and I’m not talking about Breath of the Wild 😉 <a href="https://t.co/jbNwRc8nDE">https://t.co/jbNwRc8nDE</a></p>&mdash; Riles 🤷‍♂️ (@rileytestut) <a href="https://twitter.com/rileytestut/status/881552932352741377?ref_src=twsrc%5Etfw">July 2, 2017</a></blockquote>
 
-<blockquote class="twitter-tweet"><p lang="en" dir="ltr">Delta core frameworks are now open source! <a href="https://t.co/uj1ijuWvZ9">https://t.co/uj1ijuWvZ9</a> <a href="https://t.co/XccPyHNpgp">https://t.co/XccPyHNpgp</a> <a href="https://t.co/gQ3GxUixPU">https://t.co/gQ3GxUixPU</a> <a href="https://t.co/ZjxKZ5JGem">https://t.co/ZjxKZ5JGem</a></p>&mdash; Riles 🤷‍♂️ (@rileytestut) <a href="https://twitter.com/rileytestut/status/908446178928234496?ref_src=twsrc%5Etfw">September 14, 2017</a></blockquote>
+<blockquote class="twitter-tweet"><p lang="en" dir="ltr">Delta core frameworks are now open source!</p>&mdash; Riles 🤷‍♂️ (@rileytestut) <a href="https://twitter.com/rileytestut/status/908446178928234496?ref_src=twsrc%5Etfw">September 14, 2017</a></blockquote>
 
 <blockquote class="twitter-tweet"><p lang="en" dir="ltr">B5 focuses on under the hood changes (to support external controllers + eventually keyboards), but some new features such as game search! <a href="https://t.co/iKSCY2zf21">pic.twitter.com/iKSCY2zf21</a></p>&mdash; Riles 🤷‍♂️ (@rileytestut) <a href="https://twitter.com/rileytestut/status/920030938674839552?ref_src=twsrc%5Etfw">October 16, 2017</a></blockquote>
 
