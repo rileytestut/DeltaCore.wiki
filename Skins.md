@@ -3,7 +3,7 @@ This will need some major proofreading. Most of the content is copied from the g
 
 # Delta Custom Skins
 
-Delta Emulator Controllers were designed with the purpose of allowing custom skins to be produced. This allows anyone to create their own skins that may or may not resemble a controller and map the button presses however they want.
+Delta Emulator Controllers were designed with the purpose of allowing custom skins to be produced. This allows anyone to create their own skins that may or may not resemble a controller and map the button presses however they want. Please read on if you are interested in making your own skin, or just want to know how custom skins work.
 
 ## Skin Basics
 
