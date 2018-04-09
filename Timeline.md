@@ -21,10 +21,16 @@ The first beta was "butter smooth" and well received by all who were in the beta
 
 <blockquote class="twitter-tweet"><p lang="en" dir="ltr">Surprise! Press beta testers check your inboxes; Delta beta 4 has arrived with Game Boy (Color) support 🎉 <a href="https://t.co/MspprUEEHw">pic.twitter.com/MspprUEEHw</a></p>&mdash; Riles 🤷‍♂️ (@rileytestut) <a href="https://twitter.com/rileytestut/status/859778138225614848?ref_src=twsrc%5Etfw">May 3, 2017</a></blockquote>
 
+The release of Beta 4, was the biggest beta of Delta yet, it added an entirely new system to the mix: Game Boy Color. With this release, only a few major features remained to be seen in the emulator. Cloud Syncing and N64.
+
 <blockquote class="twitter-tweet"><p lang="en" dir="ltr">Playing the best Zelda game ever made on the go is pretty great…and I’m not talking about Breath of the Wild 😉 <a href="https://t.co/jbNwRc8nDE">https://t.co/jbNwRc8nDE</a></p>&mdash; Riles 🤷‍♂️ (@rileytestut) <a href="https://twitter.com/rileytestut/status/881552932352741377?ref_src=twsrc%5Etfw">July 2, 2017</a></blockquote>
 
 <blockquote class="twitter-tweet"><p lang="en" dir="ltr">Delta core frameworks are now open source!</p>&mdash; Riles 🤷‍♂️ (@rileytestut) <a href="https://twitter.com/rileytestut/status/908446178928234496?ref_src=twsrc%5Etfw">September 14, 2017</a></blockquote>
 
+Under the GNU licensing, the source code of Delta was to be released and available to the open public. This meant that “technically” Delta just entered an open beta stage. If you had the tools to download and compile the source code for Delta and install to your device, you could use it.
+
 <blockquote class="twitter-tweet"><p lang="en" dir="ltr">B5 focuses on under the hood changes (to support external controllers + eventually keyboards), but some new features such as game search! <a href="https://t.co/iKSCY2zf21">pic.twitter.com/iKSCY2zf21</a></p>&mdash; Riles 🤷‍♂️ (@rileytestut) <a href="https://twitter.com/rileytestut/status/920030938674839552?ref_src=twsrc%5Etfw">October 16, 2017</a></blockquote>
 
 <blockquote class="twitter-tweet"><p lang="en" dir="ltr">FINALLY finished Delta beta 6. What started as a small update to add iPhone X support ended up containing *lots* of fixes and improvements that have been on the todo list for a while 🎉 <a href="https://t.co/mlVavoTL5b">pic.twitter.com/mlVavoTL5b</a></p>&mdash; Riles 🤷‍♂️ (@rileytestut) <a href="https://twitter.com/rileytestut/status/949013726161752064?ref_src=twsrc%5Etfw">January 4, 2018</a></blockquote>
+
+With slow, and steady improvements in the background of the app, the foundations and structure of the app became more and more bug free. Still, the biggest features remaining since beta 4, continued to lurk around the corner.
