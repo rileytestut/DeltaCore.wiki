@@ -18,6 +18,9 @@ Note: In the future there will likely be these additional methods:
 * Tap the plus button in the top right corner of the main screen to launch the in-app web browser. Go to the place where you normally get your ROMs, then find the game you want to download. Begin the download, and it'll automatically appear for you to play when it's done.
 * If you already have ROMs for Delta in Google Drive (as a part of the [Cloud Syncing Feature](/rileytestut/DeltaCore/wiki/Syncing)): Tap on the setting button in top left corner of the main screen, then scroll down and activate Google Drive ROM syncing on your device. Both the ROMs and saves you may have should begin to download automatically. It is not yet clear _exactly_ how this feature will work.
 
+**My ROM isn’t importing correctly, how do I fix this?**
+Check out the ROM guidelines for each system [here](/rileytestut/DeltaCore/wiki/ROMs). If your ROM meets the guidelines and still doesn’t work, you might have a corrupted ROM and you should replace it with a new one.
+
 **How do I delete games from Delta?**
 Simply long-press the image of the ROM you want to delete, press the delete button and confirm any additional dialogue that pops up. Any save data that you have in Dropbox or Google Drive will _not_ be deleted.
 
