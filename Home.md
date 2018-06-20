@@ -1,4 +1,8 @@
-<center><img src=“https://raw.githubusercontent.com/noah978/deltaemulator.github.io/master/images/logotype.svg”><center/>
+<center>
+
+![Logo](https://raw.githubusercontent.com/noah978/deltaemulator.github.io/master/images/logotype.svg?sanitize=true)
+
+</center>
 
 Delta Emulator is an iOS multi-system emulator written from the bottom up by Riley Testut, the previous lead developer of popular emulator, GBA4iOS. The emulator is currently in closed-beta and is undergoing thorough testing before its public release. The release is close! Delta 1.0, _coming Summer 2018._
 
