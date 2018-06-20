@@ -35,7 +35,7 @@ As part of a later update to Delta, there will be a database of cheats in which 
 
 * Format is XXXX YYYY.
 
-**GameShark** (sometimes known as pro action replay
+**GameShark** (sometimes known as pro action replay)
 
 * Format is XXXXXXXX.
 
