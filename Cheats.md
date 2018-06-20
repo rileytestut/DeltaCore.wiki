@@ -20,11 +20,7 @@ As part of a later update to Delta, there will be a database of cheats in which 
 
 ## Game Boy Advance
 
-**Action Replay**
-
-* Format is XXXXXXXX YYYYYYYY.
-
-**GameShark**
+**GameShark** (sometimes known as action replay)
 
 * Format is XXXXXXXX YYYYYYYY.
 * Only GameShark Advance Codes are accepted, GameShark SP Codes will not work.
@@ -37,8 +33,14 @@ As part of a later update to Delta, there will be a database of cheats in which 
 
 **Game Genie**
 
-* Format is XXXX YYYY
+* Format is XXXX YYYY.
 
-**Pro-Action Replay**
+**GameShark** (sometimes known as pro action replay
 
 * Format is XXXXXXXX.
+
+## Nintendo 64
+
+**GameShark** (sometimes known as pro action replay)
+
+* Format is XXXXXXXX XXXX.
