@@ -11,8 +11,8 @@ Delta supports all devices iOS 10 and up, including the iPhone X! In its current
 
 **How do I add games to Delta?**
 There are currently 2 ways to add games to Delta:
-1. Open a web browser (Ex. Safari, Chrome, etc.) on your iOS device, go to the place you normally get your ROMs, then find the game you want to download. Begin the download, and wait until it completes. Once it's downloaded, tap either "Open in Delta..." or "Open in..." and tap Delta, and it'll then open Delta with the game ready for you to play. The "Open in" button will also work with any other application that you may store your games in. (Ex. Google Drive, Dropbox, Files, etc.)
-2. Download the game you want to play on your computer. Open iTunes with your iOS device plugged in, then click on your device in the top right corner. Click "Apps" at the top of the screen, then scroll to down to the "File Sharing" section. Click Delta, then drag in the games you want to play.
+1. Open a web browser (Ex. Safari, Chrome, etc.) on your iOS device, go to the place you normally download your ROMs, then find the game you want to download. Begin the download, and wait until it completes. Once it's downloaded, tap either "Open in Delta..." or "Open in..." and tap Delta, and it'll then open Delta with the game ready for you to play. The "Open in" button will also work with any other application that you may store your games in. (Ex. Google Drive, Dropbox, Files, etc.)
+2. Download the ROM you want to play on your computer. Open iTunes with your iOS device plugged in, then click on your device in the top right corner. Click "Apps" at the top of the screen, then scroll to down to the "File Sharing" section. Click Delta, then drag in the games you want to play.
 
 Note: In the future there will likely be these additional methods:
 * Tap the plus button in the top right corner of the main screen to launch the in-app web browser. Go to the place where you normally get your ROMs, then find the game you want to download. Begin the download, and it'll automatically appear for you to play when it's done.
@@ -37,6 +37,9 @@ While playing a game, tap the Menu button, then tap the "Fast Forward" icon (two
 
 **How do I sustain a button?**
 While playing a game, tap the Menu button, then tap the "Sustain Button" icon. This will bring up the controller so you can choose which button to sustain. Or, if you have an MFi controller connected to your device, you can configure one of the buttons to enter sustain button mode whenever it is held down. Once you have done this, either tap the button you want to remain pressed, or press anywhere there isn't a button to cancel or un-sustain a previously sustained button.
+
+**How do I change the graphics filters?**
+This is not yet supported but coming in a post v1.0 update.
 
 **Does Delta support iPad’s?**
 Yes! Not only does your game look amazing on the bigger screen, but you can continue playing your games while in multitasking splitview. Custom skins will work as well.
