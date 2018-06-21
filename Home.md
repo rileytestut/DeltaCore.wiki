@@ -16,11 +16,11 @@ Follow [@rileytestut](https://twitter.com/rileytestut/) and [@1carolinemoore](ht
 * Game Boy
 * Game Boy Color
 * Game Boy Advance
-* Super Nintendo Entertainment System
+* Super Nintendo Entertainment System / Super Famicom
 * Nintendo 64 (currently in development)
 
 ## Future Systems May Include
-* Nintendo Entertainment System
+* Nintendo Entertainment System / Famicom
 * Game & Watch
 * GameCube
 * Nintendo DS
