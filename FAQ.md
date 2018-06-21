@@ -25,7 +25,7 @@ Check out the ROM guidelines for each system [here](/rileytestut/DeltaCore/wiki/
 Simply long-press the image of the ROM you want to delete, press the delete button and confirm any additional dialogue that pops up. Any save data that you have in Dropbox or Google Drive will _not_ be deleted.
 
 **Can I transfer files between my device and my computer?**
-Yes, save files (.sav), ROMs, save states and cheats can be transferred. However, only save files and ROMs will work with other emulators as Delta save states and cheat files are only compatible with Delta. Open iTunes with your iOS device plugged in, then click on your device in the top right corner. Click "Apps" at the top of the screen, then scroll to down to the "File Sharing" section. Click Delta, and now you can drag the “Database” folder to your computer. Inside the folder is all of your data.
+Yes, save files (.sav), ROMs, save states and cheats can be transferred. However, only save files and ROMs will work with other emulators as Delta save states and cheat files are only compatible with Delta. Open iTunes with your iOS device plugged in, then click on your device in the top right corner. Click "Apps" at the top of the screen, then scroll to down to the "File Sharing" section. Click Delta, and now you can drag the “Database” folder to your desktop. Inside the folder is all of your data.
 
 **If I delete Delta, will I lose my data?**
 Yes. If the app no longer opens, copy your ROMs and save files to your computer (the database folder) so they are not lost, then you can try reinstalling the app and dragging your data back in. However, even if you do delete the app from your phone, your data in Dropbox or Google Drive will be safe and able to sync when you get Delta reinstalled.
@@ -33,7 +33,7 @@ Yes. If the app no longer opens, copy your ROMs and save files to your computer 
 ## General Features
 
 **How can I enable Fast-Forward?**
-While playing a game, tap the Menu button, then tap the "Fast Forward" icon (two triangles pointed right). Or, if you have an MFi controller connected to your device, you can configure one of the buttons to fast forward whenever it is held down.
+While playing a game, tap the Menu button, then tap the "Fast Forward" icon (two triangles pointed right). Or, if you have an MFi controller connected to your device, you can configure one of the buttons to enable fast forward whenever it is held down.
 
 **How do I sustain a button?**
 While playing a game, tap the Menu button, then tap the "Sustain Button" icon. This will bring up the controller so you can choose which button to sustain. Or, if you have an MFi controller connected to your device, you can configure one of the buttons to enter sustain button mode whenever it is held down. Once you have done this, either tap the button you want to remain pressed, or press anywhere there isn't a button to cancel or un-sustain a previously sustained button.
@@ -50,7 +50,7 @@ Not yet, but you can transfer the saves to your computer and link them together 
 ## Save States
 
 **How can I create a save state?**
-While playing a game, tap the Menu button, then tap "Save State". From the menu that appears, you can tap on a "General" save state to overwrite it, or tap the plus button in the top left to create a new save state. A snapshot of your game and a time signature will be used to help identify the save state. Please note that locked save states cannot be overridden.
+While playing a game, tap the Menu button, then tap "Save State". From the menu that appears, you can tap on a "General" save state to overwrite it, or tap the plus button in the top left to create a new save state. A snapshot of your game and a time signature will be used to help identify the save state. Please note that locked save states and auto-saves cannot be overridden.
 
 **How can I load a save state?**
 While playing a game, tap the Menu button, then tap "Load State". Tap the save state you want to load, and the game will resume from that point. You can also load the latest save state by force touching on a game, and then swiping up. If you want to choose a specific state, you can long press on the game, tap “Save States” and then select the state you wish to load. 
@@ -58,14 +58,14 @@ While playing a game, tap the Menu button, then tap "Load State". Tap the save s
 Note: When this action is performed an Auto save state will be created to allow you to return to your previous position in the game if the load was a mistake.
 
 **Can I rename save states?**
-Yes, while playing a game, tap the Menu button. Or if you are in Delta’s main menu, long press on a game. Then tap either "Save State" or "Load State". Now, tap and hold on any save (Auto save excluded), and an options list will pop up. Tap "Rename", enter the new name into the dialogue that appears, then tap "Rename".
+Yes, while playing a game, tap the Menu button. Or if you are in Delta’s main menu, long press on a game. Then tap either "Save State" or "Load State". Now, tap and hold on any save (Auto save excluded), and an options list will pop up. Tap "Rename", enter the new name into the dialogue that appears, then tap "Rename" to confirm.
 
 **Can I protect save states from being overwritten by accident?**
 While playing a game, tap the Menu button. Or if you are in Delta’s main menu, long press on a game. Then tap either "Save State" or "Load State". Now, long press on any save state (Auto saves excluded), and a dialogue will pop up asking you if you want to rename the save state or lock/unlock the save state. Tap "Lock", and the save state will be moved into the "Locked" section. You cannot overwrite a locked save state, but you can still load it and delete it. If you want to unlock a save state, tap and hold the locked save state, then tap "Unlock".
 
 ## Cheats
 
-**How do I access the Cheats menu?**
+**How do I access the cheats menu?**
 While playing a game, tap the Menu button, then tap the "Cheat Codes" icon.
 
 **How can I enable/disable cheats?**
@@ -103,10 +103,11 @@ In the Syncing menu, find the game you wish to revert to an older save file on. 
 From the main menu, tap the settings icon in the top left corner. Scroll down to the Controller Skins section, then tap one of the devices, depending on which skins you want to change. From the menu that appears, select either Portrait or Landscape, then tap the skin you want to use for the selected orientation. You can switch skins at any time.
 
 **How can I add more skins?**
-There are two ways to add skins to Delta:
+There are three ways to add skins to Delta:
 
 * Open a web browser (Ex. Safari, Chrome, etc.) on your iOS device, and go to any Delta skins website (such as GBA4iOSkins.com). Find the skin you want, and download it. Once it's downloaded, tap either "Open in Delta..." or "Open In..." then tap Delta, and it'll appear for you to select in the skin selection view.
 * Download a .deltaskin file from a Delta skin website on your computer. Open iTunes with your iOS device plugged in, then click on your device in the top right corner. Click "Apps" at the top of the screen, then scroll to down to the "File Sharing" section. Click Delta, then drag in the skin you want to use.
+* Tap the plus button in the top right corner of the main screen to launch the in-app web browser. Go to any Delta skins website (such as GBA4iOSkins.com). Find the skin you want, and download it. It will automatically appear for you to select in the skin selection view when it's done.
 
 Note: In the future, the following methods will likely be available:
 * From the skin selection view, tap the plus button in the top right. A list of views will appear with previews of what they look like. Tap the skin you want, and it'll begin downloading to your device.
