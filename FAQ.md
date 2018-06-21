@@ -10,12 +10,12 @@ Delta supports all devices iOS 10 and up, including the iPhone X!
 ## Usage
 
 **How do I add games to Delta?**
-There are currently 2 ways to add games to Delta:
+There are currently 3 ways to add games to Delta:
 1. Open a web browser (Ex. Safari, Chrome, etc.) on your iOS device, go to the place you normally download your ROMs, then find the game you want to download. Begin the download, and wait until it completes. Once it's downloaded, tap either "Open in Delta..." or "Open in..." and tap Delta, and it'll then open Delta with the game ready for you to play. The "Open in" button will also work with any other application that you may store your games in. (Ex. Google Drive, Dropbox, Files, etc.)
 2. Download the ROM you want to play on your computer. Open iTunes with your iOS device plugged in, then click on your device in the top right corner. Click "Apps" at the top of the screen, then scroll to down to the "File Sharing" section. Click Delta, then drag in the games you want to play.
+3. Tap the plus button in the top right corner of the main screen to launch the in-app web browser. Go to the place where you normally download your ROMs, then find the game you want to download. Begin the download, and it'll automatically appear for you to play when it's done.
 
 Note: In the future there will likely be these additional methods:
-* Tap the plus button in the top right corner of the main screen to launch the in-app web browser. Go to the place where you normally get your ROMs, then find the game you want to download. Begin the download, and it'll automatically appear for you to play when it's done.
 * If you already have ROMs for Delta in Google Drive (as a part of the [Cloud Syncing Feature](/rileytestut/DeltaCore/wiki/Syncing)): Tap on the setting button in top left corner of the main screen, then scroll down and activate Google Drive ROM syncing on your device. Both the ROMs and saves you may have should begin to download automatically. It is not yet clear _exactly_ how this feature will work.
 
 **My ROM isn’t importing correctly, how do I fix this?**
