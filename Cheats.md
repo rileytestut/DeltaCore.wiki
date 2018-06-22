@@ -31,6 +31,12 @@ As part of a later update to Delta, there will be a database of cheats in which 
 
 * Format is XXXXXXXX YYYY.
 
+## Nintendo Entertainment System
+
+**Game Genie**
+
+* Format is XXXXXX
+
 ## Super Nintendo Entertainment System
 
 **Game Genie**
@@ -45,4 +51,4 @@ As part of a later update to Delta, there will be a database of cheats in which 
 
 **GameShark** (sometimes known as pro action replay)
 
-* Format is XXXXXXXX XXXX.
+* Format is XXXXXXXX YYYY.
