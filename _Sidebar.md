@@ -4,6 +4,8 @@
 
 [GBADeltaCore](/rileytestut/GBADeltaCore)
 
+[NESDeltaCore](/rileytestut/NESDeltaCore)
+
 [SNESDeltaCore](/rileytestut/SNESDeltaCore)
 
 [N64DeltaCore](/rileytestut/N64DeltaCore)
