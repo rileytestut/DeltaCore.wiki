@@ -12,15 +12,24 @@ Delta Emulator’s official website is [DeltaEmulator.com](http://deltaemulator.
 
 Follow [@rileytestut](https://twitter.com/rileytestut/) and [@1carolinemoore](https://twitter.com/1carolinemoore) for updates. Check out [Riley Testut’s Blog](http://rileytestut.com) for previous posts and updates about Delta.
 
-## Currently Supported Systems
+# Currently Supported Systems
+### Gambatte
 * Game Boy
 * Game Boy Color
+
+### VBA-M
 * Game Boy Advance
+
+### Nestopia
 * Nintendo Entertainment System / Famicom
+
+### Snes9x
 * Super Nintendo Entertainment System / Super Famicom
+
+### Mupen64plus
 * Nintendo 64 (currently in development)
 
-## Future Systems May Include
+# Future Systems May Include
 * Game & Watch
 * Nintendo DS
 * GameCube
