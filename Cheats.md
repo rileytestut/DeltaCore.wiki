@@ -25,7 +25,6 @@ As part of a later update to Delta, there will be a database of cheats in which 
 **GameShark** (sometimes known as action replay)
 
 * Format is XXXXXXXX YYYYYYYY.
-* Only GameShark Advance Codes are accepted, GameShark SP Codes will not work.
 
 **Code Breaker**
 
