@@ -20,7 +20,7 @@ Follow [@rileytestut](https://twitter.com/rileytestut/) and [@1carolinemoore](ht
 ### VBA-M
 * Game Boy Advance
 
-### Nestopia (enhanced)
+### Nestopia
 * Nintendo Entertainment System / Famicom
 
 ### Snes9x
