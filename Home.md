@@ -13,27 +13,27 @@ Delta Emulator’s official website is [DeltaEmulator.com](http://deltaemulator.
 Follow [@rileytestut](https://twitter.com/rileytestut/) and [@1carolinemoore](https://twitter.com/1carolinemoore) for updates. Check out [Riley Testut’s Blog](http://rileytestut.com) for previous posts and updates about Delta.
 
 # Currently Supported Systems
-### Gambatte
+### [Gambatte](https://github.com/sinamas/gambatte)
 * Game Boy
 * Game Boy Color
 
-### VBA-M
+### [VBA-M](https://github.com/visualboyadvance-m/visualboyadvance-m)
 * Game Boy Advance
 
-### Nestopia
+### [Nestopia](http://nestopia.sourceforge.net/) <!-- Not hosted on github, so webpage is linked instead. -->
 * Nintendo Entertainment System / Famicom
 
-### Snes9x
+### [Snes9x](https://github.com/snes9xgit/snes9x)
 * Super Nintendo Entertainment System / Super Famicom
 
-### Mupen64plus
+### [Mupen64plus](https://github.com/mupen64plus/mupen64plus-core)
 * Nintendo 64 (currently in development)
 
 # Future Systems May Include
 * Game & Watch
 * Nintendo DS
 * GameCube
-* PlayStation
+* PlayStation 1
 * PlayStation Portable
 
 ## [Delta FAQ](/rileytestut/DeltaCore/wiki/FAQ)
