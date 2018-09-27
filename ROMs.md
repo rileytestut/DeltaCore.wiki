@@ -12,6 +12,6 @@ When importing ROMs into Delta it is suggested that you import it as a zip (.zip
 
 **Nintendo / Famicom** = (.nes) or (.fc)
 
-**Super Nintendo / Super Famicom** = (.snes) or (.sfc)
+**Super Nintendo / Super Famicom** = (.snes) or (.sfc) or (.smc)
 
 **Nintendo 64** = (.n64)
