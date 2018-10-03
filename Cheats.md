@@ -8,7 +8,7 @@ If you have a code that has been _proved_ to work on other emulators, please che
 
 As part of a later update to Delta, there will be a database of cheats in which users can search for cheats without ever having to leave the app. In fact, users won’t even need to copy and paste them, cheats of your choice will simply be added to your personal collection. The document below contains a set of GBA cheats that have all been verified to work in Delta, and will help to serve as the beginning of Delta’s cheat database.
 
-[GBA Cheats](https://docs.google.com/document/d/11duQFRrVjW-Hedgrxmr0mKkXla8keLjhpBQhmo3-zQA)
+[Cheat Database](https://goo.gl/1bCJym)
 
 ## Game Boy Color / Game Boy
 
