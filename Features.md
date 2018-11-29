@@ -1,10 +1,11 @@
 # Current Features
 
-* Custom Skins
-* MFi Controller Input Mapping
+* Custom Skins for touch controls
+* MFi Controller support and Input Mapping
 * Save States
 * Cloud Syncing
-* 
+* Cheat Codes
+
 
 # Future Features (only possible, not guaranteed)
 
