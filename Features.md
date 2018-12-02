@@ -1,10 +1,13 @@
 # Current Features
 
-* Custom Skins for touch controls
-* MFi Controller support and Input Mapping
-* Save States
-* Cloud Syncing
-* Cheat Codes
+* Custom skins for touch controls
+* MFi controller support and input mapping
+* Full keyboard support
+* Home screen icon 3D Touch shortcut
+* Save states
+* Sustain button
+* Cloud syncing
+* Cheat codes
 
 
 # Future Features (only possible, not guaranteed)
