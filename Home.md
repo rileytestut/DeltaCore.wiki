@@ -39,6 +39,9 @@ Follow [@rileytestut](https://twitter.com/rileytestut/) and [@1carolinemoore](ht
 ## [Delta FAQ](/rileytestut/DeltaCore/wiki/FAQ)
 All of the most frequently asked questions about Delta, answered.
 
+## [Delta Features](/rileytestut/DeltaCore/wiki/Features)
+A succinct list of everything Delta can do.
+
 ## [Delta Cheat Codes](/rileytestut/DeltaCore/wiki/Cheats)
 All the types of cheat code formats allowed in Delta.
 
