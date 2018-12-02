@@ -34,3 +34,16 @@ Under the GNU licensing, the source code of Delta was to be released and availab
 <blockquote class="twitter-tweet"><p lang="en" dir="ltr">FINALLY finished Delta beta 6. What started as a small update to add iPhone X support ended up containing *lots* of fixes and improvements that have been on the todo list for a while 🎉 <a href="https://t.co/mlVavoTL5b">pic.twitter.com/mlVavoTL5b</a></p>&mdash; Riles 🤷‍♂️ (@rileytestut) <a href="https://twitter.com/rileytestut/status/949013726161752064?ref_src=twsrc%5Etfw">January 4, 2018</a></blockquote>
 
 With slow, and steady improvements in the background of the app, the foundations and structure of the app became more and more bug free. Still, the biggest features remaining since beta 4, continued to lurk around the corner.
+
+However, in order for Riley to keep working on Delta in his free time, he had to actually have time. Between senior year classes and interning as a software developer, there was little time to be had. In his [blog post](http://rileytestut.com/blog/2018/04/08/delta-version-1-0-and-beyond/) he explained the delay but promised that Delta would be released in the summer of 2018.
+
+In the weeks immediately following Riley Testut’s graduation, a rather unexpected version of Delta emerged.
+
+<blockquote class="twitter-tweet"><p lang="en" dir="ltr">Introducing Delta Lite: an NES emulator with all the features you love from Delta, packaged in a Swift Playground for all iPad owners to download and enjoy 🎉 <a href="https://t.co/ni3lLlQ62a">https://t.co/ni3lLlQ62a</a> <a href="https://t.co/mMkhpdcHOt">pic.twitter.com/mMkhpdcHOt</a></p>&mdash; Riles 🤷‍♂️ (@rileytestut) <a href="https://twitter.com/rileytestut/status/1009927555602964480?ref_src=twsrc%5Etfw">June 21, 2018</a></blockquote>
+
+Delta Lite was the familiar interface and features of Delta, but usable only within Apple’s Swift Playgrounds app which is only available for iPads. It showcased an imaginative use of the iPads retail space and interactivity with multitasking. Perhaps more importantly, Delta Lite ran only NES games. This confirmed that the full version of Delta would now include NES in addition to the others.
+
+The end of summer shortly arrived, but there still hadn’t been any further betas, and the release of Delta v1.0 was further delayed.
+
+<blockquote class="twitter-tweet"><p lang="en" dir="ltr">It’s been a while, but new Delta blog post! tl;dr I was broke, found a job to earn money over summer, quit said job, and am now working full time on Delta with no other commitments for the first time ever 🎉 <a href="https://t.co/wGnWEzXHCj">https://t.co/wGnWEzXHCj</a></p>&mdash; Riles 🤷‍♂️ (@rileytestut) <a href="https://twitter.com/rileytestut/status/1046848629502144513?ref_src=twsrc%5Etfw">October 1, 2018</a></blockquote>
+
