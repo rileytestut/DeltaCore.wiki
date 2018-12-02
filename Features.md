@@ -1,10 +1,14 @@
 # Current Features
 
 * Custom skins for touch controls
+* Phone vibration for controller feedback
+* Fully optimized iPad support
 * MFi controller support and input mapping
 * Full keyboard support
 * Home screen icon 3D Touch shortcut
-* Save states
+* Automatic cover art and custom
+* Save states with the ability to lock
+* In-app browser
 * Sustain button
 * Cloud syncing
 * Cheat codes
@@ -19,3 +23,5 @@
 * Ability to search database of popular cheat codes in app
 * Variable fast forward speeds
 * Custom graphics filters to alter the coloring or appearance of games
+* URL scheme support
+* WarioWare Twisted! support
