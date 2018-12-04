@@ -17,6 +17,10 @@ When the beta was first released in December 2016, Twitter exploded with praise 
 
 The first beta was "butter smooth" and well received by all who were in the beta. Several of the beta testers considered it one of their favorite christmas presents.
 
+<blockquote class="reddit-card" data-card-created="1543959588"><a href="https://www.reddit.com/r/jailbreak/comments/63qx64/upcoming_delta_beta_3_released/">[Upcoming] Delta Beta #3 Released!</a> from <a href="http://www.reddit.com/r/jailbreak">r/jailbreak</a><p>There is a new option to select the game cover art from an online database, the GBA and SNES skins have been reworked to be more modern (pics coming in the morning), and a whole bunch of bug fixes. Riley has promised (bamboozle free) that the next beta will be a big one. Like GBC support big.</blockquote>
+
+Beta 3 was rather quietly released, but told of bigger features to come.
+
 <blockquote class="twitter-tweet"><p lang="et" dir="ltr">Beta 4...soon 👀 <a href="https://twitter.com/hashtag/delta?src=hash&amp;ref_src=twsrc%5Etfw">#delta</a> <a href="https://t.co/6afsXl5W7K">pic.twitter.com/6afsXl5W7K</a></p>&mdash; Caroline Moore (@1CarolineMoore) <a href="https://twitter.com/1CarolineMoore/status/851929672065572864?ref_src=twsrc%5Etfw">April 11, 2017</a></blockquote>
 
 <blockquote class="twitter-tweet"><p lang="en" dir="ltr">Surprise! Press beta testers check your inboxes; Delta beta 4 has arrived with Game Boy (Color) support 🎉 <a href="https://t.co/MspprUEEHw">pic.twitter.com/MspprUEEHw</a></p>&mdash; Riles 🤷‍♂️ (@rileytestut) <a href="https://twitter.com/rileytestut/status/859778138225614848?ref_src=twsrc%5Etfw">May 3, 2017</a></blockquote>
