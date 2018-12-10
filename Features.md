@@ -24,4 +24,4 @@
 * Variable fast forward speeds
 * Custom graphics filters to alter the coloring or appearance of games
 * URL scheme support
-* WarioWare Twisted! support
+* WarioWare Twisted! support and other games like Kirby Tilt’n Tumble that require rotation to play
