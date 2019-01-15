@@ -1,4 +1,4 @@
-# Current Features
+## Current Features
 
 * Custom skins for touch controls
 * Phone vibration for controller feedback
@@ -14,7 +14,8 @@
 * Cheat codes
 
 
-# Future Features (only possible, not guaranteed)
+## Future Features 
+### This list is only possible, not guaranteed
 
 * Multiplayer support for various consoles and handhelds
 * Native Apple TV support
