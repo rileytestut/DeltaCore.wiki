@@ -4,14 +4,11 @@ Delta Emulator only supports _some_ systems and each one of those systems requir
 
 When importing ROMs into Delta it is suggested that you import it as a zip (.zip) file. When creating the zip file, be sure include only the ROM, if you zip a folder with a ROM inside the folder, it will fail to import.
 
-**Game Boy** = (.gb)
-
-**Game Boy Color** = (.gbc)
-
-**Game Boy Advance** = (.gba)
-
-**Nintendo / Famicom** = (.nes) or (.fc)
-
-**Super Nintendo / Super Famicom** = (.snes) or (.sfc) or (.smc)
-
-**Nintendo 64** = (.n64)
+| Game System                               |                             |
+|-------------------------------------------|-----------------------------|
+| **Game Boy**                              | `.gb`                       |
+| **Game Boy Color** =                      | `.gbc`                      |
+| **Game Boy Advance** =                    | `.gba`                      |
+| **Nintendo / Famicom** =                  | `.nes` , `.fc`              |
+| **Super Nintendo / Super Famicom** =      | `.snes` , `.sfc` , `.smc`   |
+| **Nintendo 64** =                         | `.n64`                      |
