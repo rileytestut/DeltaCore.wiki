@@ -2,7 +2,7 @@
 
 This page will outline the different types of cheat codes accepted, for what systems and their format. All codes used in Delta should be alphanumeric and follow the required format. All “Master Codes” should automatically be implemented by Delta, if it doesn’t work try adding the master code at the beginning of the cheat. 
 
-Also be aware that some cheat codes may only work for specific *versions* of the game. For example, the ROM an be either the original release of Pokémon Emerald or the revised version, and a single cheat code will not work with both.
+Also be aware that some cheat codes may only work for specific *versions* of the game. For example, the ROM may be either the original release of Pokémon Emerald or the revised version, and a single cheat code will not work with both.
 
 If you have a code that has been _proved_ to work on other emulators, please check to see if an issue has already been submitted, if not, you should submit a new issue at the corresponding emulator core.
 
