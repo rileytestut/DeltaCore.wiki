@@ -1,4 +1,4 @@
-### Emulation Cores
+### Repository Links
 
 [GBCDeltaCore](/rileytestut/GBCDeltaCore)
 
