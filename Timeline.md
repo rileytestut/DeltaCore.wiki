@@ -51,3 +51,10 @@ The end of summer shortly arrived, but there still hadn’t been any further bet
 
 <blockquote class="twitter-tweet"><p lang="en" dir="ltr">It’s been a while, but new Delta blog post! tl;dr I was broke, found a job to earn money over summer, quit said job, and am now working full time on Delta with no other commitments for the first time ever 🎉 <a href="https://t.co/wGnWEzXHCj">https://t.co/wGnWEzXHCj</a></p>&mdash; Riles 🤷‍♂️ (@rileytestut) <a href="https://twitter.com/rileytestut/status/1046848629502144513?ref_src=twsrc%5Etfw">October 1, 2018</a></blockquote>
 
+After another great hiatus, Riley Testut created a "twitterstorm" to announce the current state of Delta.
+
+<blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">First, syncing! Finally, after *many* busy months, I’m wrapping up work on Delta’s syncing functionality. It works just like with GBA4iOS, but with some small additions. For one, the games themselves actually sync now, not just save states and cheats! <a href="https://t.co/V16tVJrvR4">pic.twitter.com/V16tVJrvR4</a></p>&mdash; Riles 🤷‍♂️ (@rileytestut) <a href="https://twitter.com/rileytestut/status/1087251561263226881?ref_src=twsrc%5Etfw">January 21, 2019</a></blockquote>
+
+The syncing function was almost complete, and included the ability to sync ROM's and saves. Riley Testut also introduced the ability to move back to previous versions of your save files. The seventh beta, including a boat load of new features was on its way.
+
+ 
