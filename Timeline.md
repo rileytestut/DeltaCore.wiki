@@ -5,7 +5,7 @@ In the very beginning of Delta’s known existence, we first found it in the GBA
 
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/vOSvWpXydu0/0.jpg)](https://www.youtube.com/watch?v=vOSvWpXydu0)
 
-It was discovered that within the video, a clip of the SNES game Chrono Trigger was used, hinting towards what Delta might be. It was also discovered that the ending melody in the last seconds of the video, a slowed down version of The Forest Maze from Super Mario RPG (SNES) was played. Of course, it was all speculation until Riley Testut released the teaser homepage of Delta, [deltaemulator.com](http://deltaemulator.com), which featured images of GBC, GBA, SNES and N64. When he first opened beta application in December of 2016, the beta applications started pouring in.
+It was discovered that within the video, a clip of the SNES game Chrono Trigger was used, hinting towards what Delta might be. It was also discovered that the ending melody in the last seconds of the video, a slowed down version of The Forest Maze from Super Mario RPG (SNES) was played. Of course, it was all speculation until Riley Testut released the teaser homepage of Delta, [deltaemulator.com](http://deltaemulator.com), which featured images of GBC, GBA, SNES and N64. When he first opened beta application in December of 2016, the beta applications started pouring in. Later it was revealed that Delta had been in progress since March of 2015.
 
 <blockquote class="twitter-tweet"><p lang="en" dir="ltr">And the Beta Testers Are... <a href="https://t.co/FvJmVRJWhY">https://t.co/FvJmVRJWhY</a></p>&mdash; Riles 🤷‍♂️ (@rileytestut) <a href="https://twitter.com/rileytestut/status/810948506269650944?ref_src=twsrc%5Etfw">December 19, 2016</a></blockquote>
 
