@@ -10,7 +10,8 @@
 * Save states with the ability to lock
 * In-app browser
 * Sustain button
-* Cloud syncing
+* Cloud syncing for roms, saves and cheatcodes
+* Ability to switch to earlier versions of saves
 * Cheat codes
 
 
