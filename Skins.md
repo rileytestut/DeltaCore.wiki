@@ -1,5 +1,5 @@
-# Warning: Tutorial still under construction
-This will need some major proofreading. Most of the content is copied from the gba4ios tutorial, some of it is edited to my own knowledge of the updated skin system. It also lacks info for the iPad skins, I figured it would be better to add that later
+# ⚠️ Warning: Tutorial still under construction ⚠️
+This will need some major proofreading. Most of the content is copied from the gba4ios tutorial, some of it is edited to my own knowledge of the updated skin system. It also lacks any specifics for the iPad compatible skins, I figured it would be better to add that once its actually implemented.
 
 # Delta Custom Skins
 
@@ -32,23 +32,23 @@ Open up the info.json file and you should see these five items.
 
 In this section, we’ll focus on the first 4.
 
-**name**
+### name
 
 This item is rather self-explanatory, this is what the skin will be called within Delta’s skin selection menu. Replace the name with whatever you would like to name your skin an then save.
 
-**identifier**
+### identifier
 
 This is how Delta internally uses and stores skin files. To ensure that one skin doesn't overwrite another skin, each skin identifier should be unique. For example, the default Delta skins have the identifier com.Delta.gba.standard.
 
-**gameTypeIdentifier**
+### gameTypeIdentifier
 
 This is how Delta further determines the compatibility of each skin and identifies it. Similar to the identifier, the goal is for each gameTypeIndentifier to be unique. Apple recommends using the reverse-DNS format (com.[designer name].[skin name]) when making an app identifier, so we recommend a similar format for skin identifiers. For example, the default Delta skins have the gameTypeIdentifier com.rileytestut.Delta.game.gba.
 
-**debug**
+### debug
 
 This determines whether the skin should be displayed in “debug mode.” By default this is set to false, but when set to true, Delta will overlay red squares on top of where the buttons are mapped to. It’s recommended that you set this to true while making your skin, so that the buttons can nicely match up with the image.
 
-![Debug Mode Enabled](/rileytestut/)
+<!-- ![Debug Mode Enabled]() Need image for this-->
 
 ## Images
 
@@ -68,11 +68,11 @@ On the info.json file, contained within “representations,” open up the devic
 
 For the purposes of this section, we will only focus on the **assets** and **translucent** items.
 
-**translucent**
+### translucent
 
 You can determine whether the orientation you're editing should support Delta's customizable opacity feature. Typically, only landscape skins that go on top of the game screen support this feature, but there's nothing stopping you from enabling it on other types of skins, or even disabling it for your own landscape overlay skin. To enable this feature, set the value to true. If you want to disable this feature, set it to false.
 
-**assets** (could use updated information)
+### assets (needs updated information)
 
 The assets section is used to load the controller skin images. It should be in this format "resizable" : "name_of_file" In the standard skins it looks like this  "resizable" : "iphone_landscape.pdf" and we __strongly__ recommend that you name your images in a similar naming convention. But you can change the names of your images to anything you want so long as each one is unique and your info.json file reflects that name.
 
@@ -98,49 +98,49 @@ NOTE: All types of screens are retina except for the iPhone X which has a _Super
 
 Exactly how you find the location and size of the skin buttons may vary, but all Delta skins were mapped by downsizing images to non-retina sizes, opening them in **Photoshop**, and using a combination of masks and the Info window to find the exact pixel locations of each button. Once you find the required information, you can fill in the button mappings for each button ( x and y refer to the x and y co-ordinates of the top left of the button location).
 
-Just so you know what each button does, they're each listed individally below. Some have (slightly) different mapping requirements than others, so make sure to read them all!
+Just so you know what each button does, they're each listed individually below. Some have (slightly) different mapping requirements than others, so make sure to read them all!
 
-**dpad**
+### dpad
 
 The plus-button-like control usually located on the left side of the skin. Typically, it controls movement in games. Unlike other controls, this control is actually divided up into nine sections: eight control directions, and a center neutral section. However, there aren't nine separate mappings for each section; there's only one for the entire D-Pad. So how does Delta know how to divide up the D-Pad into different sections? Simple, it just divides the button mapping you give it into three equal sections horizontally and three equal sections vertically. Because of this, it is very important that you map the D-Pad exactly as it appears on the skin, and with no extra padding, or else the directions will not exactly match what the user sees. To properly add padding without messing up the mapping, you can take advantage of the extendedEdges property, which will be explained in more detail below.
 
-**a**
+### a
 
 The A button. Typically, this is used to select or confirm options in the game. It is considered the primary button.
 
-**b**
+### b
 
 The B button. Typically, this is used to cancel or perform secondary functions in the game.
 
-**ab**
+### ab
 
 Some skins may have an AB button. When pressed, this button actually presses both the A and B buttons at once, which can be useful for certain games. Including it is the designers choice.
 
-**start**
+### start
 
 The Start button. Typically, this pauses the game.
 
-**select**
+### select
 
 The Select button. Typically, this performs a secondary function in the game.
 
-**l**
+### l
 
 The L button. Because Game Boys / Game Boy Colors don't have an L button, it's strongly recommended that you delete it from your GBC skin, or else you may confuse the user when they feel a vibration by tapping it and it doesn't do anything.
 
-**r**
+### r
 
 The R button. Because Game Boys / Game Boy Colors don't have an R button, it's strongly recommended that you delete it from your GBC skin, or else you may confuse the user when they feel a vibration by tapping it and it doesn't do anything.
 
-**menu**
+### menu
 
 While the Start button typically pauses the game, this pauses the entire emulator, and allows you to access features such as Save States, Cheat Codes and Fast Forward. As always, make sure to map it exactly without padding, since the pause menu that appears relies on the mapping to position itself next to the button on an iPad.
 
-**screen**
+### screen
 
 Some skins (typically landscape skins) may choose to position the game screen themselves, either to fit it in a hole designed for the screen in the image, or possibly just to change how big the game screen is.
 
-**extendedEdges**
+### extendedEdges
 
 In addition to the extendedEdges item in each button mapping, there is also a orientation-specific extendedEdges item. Each extendedEdges item consists of four sub-items: top, bottom, left, and right. These four items "extend" the edge of a button in that direction by whatever value it has been set to. For example, the A button may have a mapping of:
 
