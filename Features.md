@@ -2,18 +2,17 @@
 
 * Custom skins for touch controls
 * Phone vibration for controller feedback
-* Fully optimized iPad support
+* Fully optimized iPad support (split-screen)
 * MFi controller support and input mapping
-* Full keyboard support
+* Full keyboard support and input mapping
 * Home screen icon 3D Touch shortcut
 * Automatic cover art and custom
 * Save states with the ability to lock
 * In-app browser
 * Sustain button
-* Cloud syncing for roms, saves and cheatcodes
-* Ability to switch to earlier versions of saves
+* Cloud syncing for ROMs, saves and cheat codes
+* Cloud syncing version history
 * Cheat codes
-
 
 ## Future Features 
 ### This list is only possible, not guaranteed
