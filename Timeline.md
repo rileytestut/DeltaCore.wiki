@@ -15,7 +15,7 @@ When the beta was first released in later that month, Twitter exploded with prai
 
 <blockquote class="twitter-tweet"><p lang="cs" dir="ltr">Naplno testuji emulátor Delta od <a href="https://twitter.com/rileytestut?ref_src=twsrc%5Etfw">@rileytestut</a> Tohle je panečku retro Mário a na sedmičce podporuje i Taptic Engine více brzy na <a href="https://twitter.com/Jablickar?ref_src=twsrc%5Etfw">@Jablickar</a> <a href="https://t.co/26WEfpqQA2">pic.twitter.com/26WEfpqQA2</a></p>&mdash; Filip Brož (@Broz1k) <a href="https://twitter.com/Broz1k/status/811633517595652096?ref_src=twsrc%5Etfw">December 21, 2016</a></blockquote>
 
-The first beta was "butter smooth" and well received by all who were in the beta. Several of the beta testers considered it one of their favorite christmas presents.
+The first beta was "butter smooth" and well received by all who were in the beta. Several of the beta testers considered it one of their favorite christmas presents. Beta 2 contained a small list of features and enhancements, but mostly [important bug fixes.](https://www.idownloadblog.com/2017/01/18/delta-emulator-beta-2-release/)
 
 <blockquote class="reddit-card" data-card-created="1543959588"><a href="https://www.reddit.com/r/jailbreak/comments/63qx64/upcoming_delta_beta_3_released/">[Upcoming] Delta Beta #3 Released!</a> from <a href="http://www.reddit.com/r/jailbreak">r/jailbreak</a><p>There is a new option to select the game cover art from an online database, the GBA and SNES skins have been reworked to be more modern (pics coming in the morning), and a whole bunch of bug fixes. Riley has promised (bamboozle free) that the next beta will be a big one. Like GBC support big.</blockquote>
 
