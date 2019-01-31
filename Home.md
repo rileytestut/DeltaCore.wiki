@@ -20,7 +20,7 @@ Follow [@rileytestut](https://twitter.com/rileytestut/) and [@1carolinemoore](ht
 ### [VBA-M](https://github.com/visualboyadvance-m/visualboyadvance-m)
 * Game Boy Advance
 
-### [Nestopia](http://nestopia.sourceforge.net/) <!-- Not hosted on github, so webpage is linked instead. -->
+### [Nestopia](https://github.com/0ldsk00l/nestopia) <!-- Original is not hosted on github, so updated version is linked instead. Here is the original: http://nestopia.sourceforge.net/-->
 * Nintendo Entertainment System / Famicom
 
 ### [Snes9x](https://github.com/snes9xgit/snes9x)
