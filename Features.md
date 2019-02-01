@@ -13,6 +13,7 @@
 * Cloud syncing for ROMs, saves and cheat codes
 * Cloud syncing version history
 * Cheat codes
+* Airplay Support
 
 ## Future Features 
 ### This list is only possible, not guaranteed
