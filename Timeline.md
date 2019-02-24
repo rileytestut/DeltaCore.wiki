@@ -57,4 +57,7 @@ After another great hiatus, Riley Testut created a "twitterstorm" to announce th
 
 The syncing function was almost complete, and included the ability to sync ROM's and saves. Riley Testut also introduced the ability to move back to previous versions of your save files. The seventh beta, including a boat load of new features was on its way.
 
- 
+With a free extra weeks of work, Beta 7 was finally released to the Press Beta Testers!
+
+<blockquote class="twitter-tweet"><p lang="en" dir="ltr">New Delta beta is out (press testers). Features NES and keyboard support! <a href="https://t.co/XvLRTszBZo">pic.twitter.com/XvLRTszBZo</a></p>&mdash; Dario Sepulveda (@mithical) <a href="https://twitter.com/mithical/status/1099069451142643712?ref_src=twsrc%5Etfw">February 22, 2019</a></blockquote>
+
