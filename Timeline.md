@@ -61,3 +61,5 @@ With a free extra weeks of work, Beta 7 was finally released to the Press Beta T
 
 <blockquote class="twitter-tweet"><p lang="en" dir="ltr">New Delta beta is out (press testers). Features NES and keyboard support! <a href="https://t.co/XvLRTszBZo">pic.twitter.com/XvLRTszBZo</a></p>&mdash; Dario Sepulveda (@mithical) <a href="https://twitter.com/mithical/status/1099069451142643712?ref_src=twsrc%5Etfw">February 22, 2019</a></blockquote>
 
+With this beta cams a long list of new features and improvements. NES support, physical keyboard support, and the first rendition of cloud syncing. Only google drive was usable as a cloud service in this beta, with Dropbox planned for a later beta. But this did include fully functional syncing for everything and version history for everything!
+
