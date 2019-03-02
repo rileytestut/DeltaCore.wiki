@@ -14,6 +14,7 @@
 * Cloud syncing version history
 * Cheat codes
 * Airplay Support
+* WarioWare Twisted! support
 
 ## Future Features 
 ### This list is only possible, not guaranteed
@@ -26,4 +27,4 @@
 * Variable fast forward speeds
 * Custom graphics filters to alter the coloring or appearance of games
 * URL scheme support
-* WarioWare Twisted! support and other games like Kirby Tilt’n Tumble that require rotation to play
+* Support for other games like Kirby Tilt’n Tumble that require rotation to play
