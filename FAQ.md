@@ -14,7 +14,7 @@ There are currently 3 ways to add games to Delta:
 1. Open a web browser (Ex. Safari, Chrome, etc.) on your iOS device, go to the place you normally download your ROMs, then find the game you want to download. Begin the download, and wait until it completes. Once it's downloaded, tap either "Open in Delta..." or "Open in..." and tap Delta, and it'll then open Delta with the game ready for you to play. The "Open in" button will also work with any other application that you may store your games in. (Ex. Google Drive, Dropbox, Files, etc.)
 2. Download the ROM you want to play on your computer. Open iTunes with your iOS device plugged in, then click on your device in the top right corner. Click "Apps" at the top of the screen, then scroll to down to the "File Sharing" section. Click Delta, then drag in the games you want to play.
 3. Tap the plus button in the top right corner of the main screen to launch the in-app web browser. Go to the place where you normally download your ROMs, then find the game you want to download. Begin the download, and it'll automatically appear for you to play when it's done.
-4. If you already have ROMs for Delta in Google Drive (as a part of the [Cloud Syncing Feature](/rileytestut/DeltaCore/wiki/Syncing)): Tap on the sync button in top right corner of the main screen, then activate Google Drive ROM syncing on your device. Both the ROMs and saves you may have should begin to download automatically.
+4. If you already have ROMs for Delta in Google Drive (as a part of the [Cloud Syncing Feature](/rileytestut/DeltaCore/wiki/Syncing)): Simply activate Google Drive syncing on your device. All the ROMs, saves, cheats and save states you may have should begin to download automatically.
 
 **My ROM isn’t importing correctly, how do I fix this?**
 Check out the ROM guidelines for each system [here](/rileytestut/DeltaCore/wiki/ROMs). If your ROM meets the guidelines and still doesn’t work, you might have a corrupted ROM and you should replace it with a new one. Double check that the ROM is zipped correctly - only the the ROM itself should be zipped, not a folder with the ROM inside.
@@ -26,7 +26,7 @@ Simply long-press the image of the ROM you want to delete, press the delete butt
 Yes, save files (.sav), ROMs, save states and cheats can be transferred. However, only save files and ROMs will work with other emulators as Delta save states and cheat files are only compatible with Delta. Open iTunes with your iOS device plugged in, then click on your device in the top right corner. Click "Apps" at the top of the screen, then scroll to down to the "File Sharing" section. Click Delta, and now you can drag the “Database” folder to your desktop. Inside the folder is all of your data.
 
 **If I delete Delta, will I lose my data?**
-Yes. If the app no longer opens, copy your ROMs and save files to your computer (the database folder) so they are not lost, then you can try reinstalling the app and dragging your data back in. However, if you do delete the app from your phone but had syncing enabled, your data in Dropbox or Google Drive will be safe and able to sync when you get Delta reinstalled.
+Yes. If the app no longer opens, copy all of your data to your computer (the database folder) so they are not lost, then you can try reinstalling the app and dragging your data back in. However, if you do delete the app from your phone but had cloud syncing enabled, your data in Dropbox or Google Drive will be safe and able to sync when you get Delta reinstalled.
 
 ## General Features
 
@@ -40,7 +40,7 @@ While playing a game, tap the Menu button, then tap the "Sustain Button" icon. T
 This is not yet supported but coming in a post v1.0 update.
 
 **Does Delta support iPad’s?**
-Yes! Not only does your game look amazing on the bigger screen, but you can continue playing your games while in multitasking splitview. Custom skins will work as well.
+Yes! Not only does your game look amazing on the bigger screen, but you can continue playing your games while in multitasking splitview. Custom skins will continue to work as well.
 
 **Can I link two devices with Delta running over WiFi/Bluetooth so I can trade Pokémon/battle/whatever else requires two GBAs?**
 Not yet, but you can transfer the saves to your computer and link them together using a program such as [VBA-Link](http://www.vbalink.info/download-gba-emulator.htm). This feature may be coming to Delta eventually! 🤞
@@ -53,7 +53,8 @@ While playing a game, tap the Menu button, then tap "Save State". From the menu 
 **How can I load a save state?**
 While playing a game, tap the Menu button, then tap "Load State". Tap the save state you want to load, and the game will resume from that point. You can also load the latest save state by force touching on a game, and then swiping up. If you want to choose a specific state, you can long press on the game, tap “Save States” and then select the state you wish to load. 
 
-Note: When this action is performed an Auto save state will be created to allow you to return to your previous position in the game if the load was a mistake. Additionally, loading and creating save states does not change your save file, so remember to save when available as well.
+**Note:** 
+When this action is performed an Auto save state will be created to allow you to return to your previous position in the game if the load was a mistake. Additionally, loading and creating save states does not change your save file, so remember to save when available as well.
 
 **Can I rename save states?**
 Yes, while playing a game, tap the Menu button. Or if you are in Delta’s main menu, long press on a game. Then tap either "Save State" or "Load State". Now, tap and hold on any save (Auto saves excluded), and an options list will pop up. Tap "Rename", enter the new name into the dialogue that appears, then tap "Rename" to confirm.
@@ -70,7 +71,7 @@ While playing a game, tap the Menu button, then tap the "Cheat Codes" icon.
 From the Cheats menu, tap a cheat to toggle between it being enabled and disabled.
 
 **How can I add new cheats?**
-From the Cheats menu, tap Edit, then tap the plus button. A new cheat menu will appear, where you can name the cheat, select what type of cheat it is, and then finally type the cheat code itself. The Cheat Code will automatically be on.
+From the Cheats menu, tap Edit, then tap the plus button. A new cheat menu will appear, where you can name the cheat, select what type of cheat it is, and then finally type the cheat code itself. The cheat code will automatically be on.
 
 **What types of cheats are supported?**
 See [here](/rileytestut/DeltaCore/wiki/Cheats) for information about accepted cheats.
@@ -78,7 +79,7 @@ See [here](/rileytestut/DeltaCore/wiki/Cheats) for information about accepted ch
 ## Dropbox / Google Drive Sync
 
 **How do I enable syncing?**
-From the main menu, tap the sync button on the top right of the main screen. From here, Delta will give you the option to sign into Dropbox or Google Drive, depending on your preference. Sign in, and Delta will start syncing data to your selected Cloud service.
+From the main menu, enter the settings and scroll down to the cloud syncing section, then click enable syncing. From here, Delta will give you the option to sign into Dropbox or Google Drive, depending on your preference. Sign in, and Delta will start syncing data to your selected cloud service.
 
 **Why are all my games listed as "Conflicted" after turning on Syncing?**
 This means a save file for this game already exists in Dropbox or Google Drive. Since Delta doesn't know which save file you'd prefer to use, it marks the game as conflicted and turns off syncing, so the correct save file isn't accidentally saved over.
