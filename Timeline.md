@@ -63,3 +63,8 @@ With a free extra weeks of work, Beta 7 was finally released to the Press Beta T
 
 With this beta cams a long list of new features and improvements. NES support, physical keyboard support, and the first rendition of cloud syncing. Only google drive was usable as a cloud service in this beta, with Dropbox planned for a later beta. But this did include fully functional syncing for everything and version history for everything!
 
+<blockquote class="twitter-tweet"><p lang="en" dir="ltr">finally got around to adding support for WarioWare: Twisted! 🎉 <a href="https://t.co/BlxXTq3yhO">pic.twitter.com/BlxXTq3yhO</a></p>&mdash; Riles 🤷‍♂️ (@rileytestut) <a href="https://twitter.com/rileytestut/status/1102002102329470976?ref_src=twsrc%5Etfw">March 3, 2019</a></blockquote>
+
+Perhaps seen as a “lesser” feature, WarioWare: Twisted! support was added to Delta, before the newest beta has even been sent to all the testers. But the elegance of Delta is most certainly going to be in the details, and this one _is_ an important detail.
+
+
