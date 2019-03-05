@@ -37,6 +37,6 @@ Finally, Delta also supports using external keyboards as game controllers, which
 
 Just like with MFi Controllers, Delta will define a default mapping of keyboard keys to game inputs for each system, which of course will also be able to be fully customized, including mapping keys to Delta-specific features as well.
 
-## Conclusion
+## Future Inputs?
 
-Delta will ship with these three forms of input, however we hope to add additional forms in the future, such as using other nearby iOS devices. (Ever thought of using your iPhone to control your iPad?) Until then, these input methods should be more than sufficient for practically any type of game imaginable, even those tricky combos.
+Delta will ship with these three forms of input, however we hope to add additional forms in the future, such as using other nearby iOS devices. (Ever thought of using your iPhone to game on your iPad?) Until then, these input methods should be more than sufficient for practically any type of game imaginable, even those tricky combos.
