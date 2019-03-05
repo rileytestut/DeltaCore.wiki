@@ -34,7 +34,7 @@ In this section, we’ll focus on the first 4.
 
 ### name
 
-This item is rather self-explanatory, this is what the skin will be called within Delta’s skin selection menu. Replace the name with whatever you would like to name your skin an then save.
+This item is rather self-explanatory, this is what the skin will be called within Delta’s skin selection menu. Replace the name with whatever you would like to name your skin.
 
 ### identifier
 
