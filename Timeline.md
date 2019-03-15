@@ -1,7 +1,7 @@
 # Delta Emulator History & Timeline
 ### _The history of Delta Emulator, written in snippets from across the internet._
 
-In the very beginning of Delta’s known existence, we first found it in the GBA4iOS 2 year anniversary video.
+In the very beginning of Delta’s known existence, we first found it in the GBA4iOS 2 year anniversary video. Before this, Delta was only a [pet project](https://twitter.com/rileytestut/status/1106658670232903681?s=21), a way to learn the new Swift programming language.
 
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/vOSvWpXydu0/0.jpg)](https://www.youtube.com/watch?v=vOSvWpXydu0)
 
@@ -66,5 +66,4 @@ With this beta cams a long list of new features and improvements. NES support, p
 <blockquote class="twitter-tweet"><p lang="en" dir="ltr">finally got around to adding support for WarioWare: Twisted! 🎉 <a href="https://t.co/BlxXTq3yhO">pic.twitter.com/BlxXTq3yhO</a></p>&mdash; Riles 🤷‍♂️ (@rileytestut) <a href="https://twitter.com/rileytestut/status/1102002102329470976?ref_src=twsrc%5Etfw">March 3, 2019</a></blockquote>
 
 Perhaps seen as a “lesser” feature, WarioWare: Twisted! support was added to Delta, before the newest beta has even been sent to all the testers. But the elegance of Delta is most certainly going to be in the details, and this one _is_ an important detail.
-
 
