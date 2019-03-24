@@ -4,7 +4,7 @@
 
 </center>
 
-Delta Emulator is an iOS multi-system emulator written from the bottom up by Riley Testut, the previous lead developer of popular emulator, GBA4iOS. The emulator is currently in closed-beta and is undergoing thorough testing before its public release. The release is close! Riley has set a tentative release of sometime before [May of 2019.](https://twitter.com/rileytestut/status/1087252332906143745)
+Delta Emulator is an iOS multi-system emulator written from the bottom up by Riley Testut, the previous lead developer of popular emulator, GBA4iOS. The emulator is currently in closed-beta and is undergoing thorough testing before its public release. The release is close! Riley has set a tentative release of sometime before the end of spring, specifically around [May of 2019.](https://twitter.com/rileytestut/status/1087252332906143745) However, “Spring” does not officially end until June 21st so there is still time.
 
 The actual "emulators" are not found in this framework because Delta was designed to be extremely modular. Each system that Delta can emulate has its own framework that contains the emulation core. The frameworks are then implemented into the _beautiful_ user interface created by this main framework. The links to each separate github repository can be found on the sidebar to the **right.** On this note, please report system-specific bugs to their corresponding  repository (Ex. Pokémon Emerald bug/glitch goes to GBA).
 
