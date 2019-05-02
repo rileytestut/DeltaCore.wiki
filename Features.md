@@ -29,3 +29,4 @@
 * URL scheme support
 * Support for other games like Kirby Tilt’n Tumble that require rotation to play
 * Additional color themes for the ui
+* Dynamic controller skins (buttons darken when clicked, etc)
