@@ -61,9 +61,13 @@ With a free extra weeks of work, Beta 7 was finally released to the Press Beta T
 
 <blockquote class="twitter-tweet"><p lang="en" dir="ltr">New Delta beta is out (press testers). Features NES and keyboard support! <a href="https://t.co/XvLRTszBZo">pic.twitter.com/XvLRTszBZo</a></p>&mdash; Dario Sepulveda (@mithical) <a href="https://twitter.com/mithical/status/1099069451142643712?ref_src=twsrc%5Etfw">February 22, 2019</a></blockquote>
 
-With this beta cams a long list of new features and improvements. NES support, physical keyboard support, and the first rendition of cloud syncing. Only google drive was usable as a cloud service in this beta, with Dropbox planned for a later beta. But this did include fully functional syncing for everything and version history for everything!
+With this beta came a long list of new features and improvements. NES support, physical keyboard support, and the first rendition of cloud syncing. Only google drive was usable as a cloud service in this beta, with Dropbox planned for a later beta. But this did include fully functional syncing for everything and version history for everything!
 
-<blockquote class="twitter-tweet"><p lang="en" dir="ltr">finally got around to adding support for WarioWare: Twisted! 🎉 <a href="https://t.co/BlxXTq3yhO">pic.twitter.com/BlxXTq3yhO</a></p>&mdash; Riles 🤷‍♂️ (@rileytestut) <a href="https://twitter.com/rileytestut/status/1102002102329470976?ref_src=twsrc%5Etfw">March 3, 2019</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">Sending Delta beta 7.1 out to all beta testers! Has all the features of beta 7 as well as some new ones, such as Dropbox in addition to Google Drive for syncing, and support for WarioWare: Twisted!</p>&mdash; Riles 🤷‍♂️ (@rileytestut) <a href="https://twitter.com/rileytestut/status/1110623348210327552?ref_src=twsrc%5Etfw">March 26, 2019</a></blockquote>
 
-Perhaps seen as a “lesser” feature, WarioWare: Twisted! support was added to Delta, before the newest beta has even been sent to all the testers. But the elegance of Delta is most certainly going to be in the details, and this one _is_ an important detail.
+Perhaps seen as a “lesser” feature, WarioWare: Twisted! support was added to Delta, before the newest beta has even been sent to all the testers. But the elegance of Delta is most certainly going to be in the details, and this one _is_ an important detail. Not only that, but dropbox became fully supported as a service in beta 7.1, meaning that only iPad optimizations and N64 remained.
+
+<blockquote class="twitter-tweet" data-lang="en"><p lang="und" dir="ltr"><a href="https://twitter.com/hashtag/N64?src=hash&amp;ref_src=twsrc%5Etfw">#N64</a> <a href="https://t.co/oTZlryiPs2">pic.twitter.com/oTZlryiPs2</a></p>&mdash; Riles 🤷‍♂️ (@rileytestut) <a href="https://twitter.com/rileytestut/status/1123309584980930560?ref_src=twsrc%5Etfw">April 30, 2019</a></blockquote>
+
+Being a huge fan of teasers, Riley Testut released the above tweet with a video of Super Mario 64 running in Delta using touch controls. Noted in a reply to the original tweet, this tease became the accounts most liked tweet, clearly there is some anticipation and love for N64.
 
