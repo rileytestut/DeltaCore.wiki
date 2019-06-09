@@ -71,3 +71,6 @@ Perhaps seen as a “lesser” feature, WarioWare: Twisted! support was added to
 
 Being a huge fan of teasers, Riley Testut released the above tweet with a video of Super Mario 64 running in Delta using touch controls. Noted in a reply to the original tweet, this tease became the accounts most liked tweet, clearly there is some anticipation and love for N64.
 
+<blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">Happy June everyone! Figured I’d start the month off right by sending out Delta w/ N64 support to press testers later today 🎉</p>&mdash; Riles 🤷‍♂️ (@rileytestut) <a href="https://twitter.com/rileytestut/status/1134869628499316736?ref_src=twsrc%5Etfw">June 1, 2019</a></blockquote>
+
+In addition to sending the 8th beta to the press testers, Riley Testut also sent the application (.ipa format) to anyone at Apple's WWDC (World Wide Developers Conference) to help entertain themselves while they were waiting around. If only we had known that we could spend $1000 on a WWDC ticket AND get a Delta beta!
