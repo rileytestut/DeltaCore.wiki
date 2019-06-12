@@ -4,6 +4,7 @@
 * Phone vibration for controller feedback
 * Fully optimized iPad support (split-screen)
 * MFi controller support and input mapping
+* Xbox and PlayStation controller support and input mapping (iOS 13+)
 * Full keyboard support and input mapping
 * Home screen icon 3D Touch shortcut
 * Automatic cover art and custom
