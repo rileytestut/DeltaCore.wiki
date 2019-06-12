@@ -12,9 +12,12 @@ Delta supports all devices iOS 10 and up, including special optimizations for th
 **How do I add games to Delta?**
 There are currently 3 ways to add games to Delta:
 1. Open a web browser (Ex. Safari, Chrome, etc.) on your iOS device, go to the place you normally download your ROMs, then find the game you want to download. Begin the download, and wait until it completes. Once it's downloaded, tap either "Open in Delta..." or "Open in..." and tap Delta, and it'll then open Delta with the game ready for you to play. The "Open in" button will also work with any other application that you may store your games in. (Ex. Google Drive, Dropbox, Files, etc.)
-2. Download the ROM you want to play on your computer. Open iTunes with your iOS device plugged in, then click on your device in the top right corner. Click "Apps" at the top of the screen, then scroll to down to the "File Sharing" section. Click Delta, then drag in the games you want to play.
-3. Tap the plus button in the top right corner of the main screen to launch the in-app web browser. Go to the place where you normally download your ROMs, then find the game you want to download. Begin the download, and it'll automatically appear for you to play when it's done.
-4. If you already have ROMs for Delta in Google Drive (as a part of the [Cloud Syncing Feature](/rileytestut/DeltaCore/wiki/Syncing)): Simply activate Google Drive syncing on your device. All the ROMs, saves, cheats and save states you may have should begin to download automatically.
+2. Download the ROM you want to play on your computer. Open iTunes with your iOS device plugged in, then click on your device in the top right corner. Click "Apps" at the top of the screen, then scroll to down to the "File Sharing" section. Click Delta, then drag in the games you want to play. Then while in the Delta app, hit the add button (top right) and select iTunes to import.
+3. If you already have ROMs for Delta in Google Drive or Dropbox (as a part of the [Cloud Syncing Feature](/rileytestut/DeltaCore/wiki/Syncing)): Simply activate syncing on your device. All the ROMs, saves, cheats and save states you may have should begin to download automatically.
+
+<!-- Not included currently.
+4. Tap the plus button in the top right corner of the main screen to launch the in-app web browser. Go to the place where you normally download your ROMs, then find the game you want to download. Begin the download, and it'll automatically appear for you to play when it's done. 
+-->
 
 **My ROM isn’t importing correctly, how do I fix this?**
 Check out the ROM guidelines for each system [here](/rileytestut/DeltaCore/wiki/ROMs). If your ROM meets the guidelines and still doesn’t work, you might have a corrupted ROM and you should replace it with a new one. Double check that the ROM is zipped correctly - only the the ROM itself should be zipped, not a folder with the ROM inside.
