@@ -26,7 +26,7 @@ Follow [@rileytestut](https://twitter.com/rileytestut/) and [@1carolinemoore](ht
 ### [Snes9x](https://github.com/snes9xgit/snes9x)
 * Super Nintendo Entertainment System / Super Famicom
 
-### [Mupen64plus](https://github.com/mupen64plus/mupen64plus-core)
+### [GlideN64](https://github.com/gonetz/GLideN64) <!--[Mupen64plus](https://github.com/mupen64plus/mupen64plus-core)-->
 * Nintendo 64
 
 # Future Systems May Include
