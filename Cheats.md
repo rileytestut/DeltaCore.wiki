@@ -12,7 +12,7 @@ As part of a later update to Delta, there will be a database of cheats in which 
 
 [Cheat Database](https://goo.gl/1bCJym)
 
-## Quick Guide Format Guide
+## Quick Format Guide
 
 | Game System                               | Cheat System                | Format                                  
 |-------------------------------------------|-----------------------------|---------------------------------------
