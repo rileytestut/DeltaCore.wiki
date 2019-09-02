@@ -55,7 +55,7 @@ After another great hiatus, Riley Testut created a "twitterstorm" to announce th
 
 <blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">First, syncing! Finally, after *many* busy months, I’m wrapping up work on Delta’s syncing functionality. It works just like with GBA4iOS, but with some small additions. For one, the games themselves actually sync now, not just save states and cheats! <a href="https://t.co/V16tVJrvR4">pic.twitter.com/V16tVJrvR4</a></p>&mdash; Riles 🤷‍♂️ (@rileytestut) <a href="https://twitter.com/rileytestut/status/1087251561263226881?ref_src=twsrc%5Etfw">January 21, 2019</a></blockquote>
 
-The syncing function was almost complete, and included the ability to sync ROM's and saves. Riley Testut also introduced the ability to move back to previous versions of your save files. The seventh beta, including a boat load of new features was on its way.
+The syncing function was almost complete, and included the ability to sync ROM's and saves. Riley Testut also introduced the ability to move back to previous versions of your save files. The seventh beta, including a boat load of new features was on its way. With this series of posts, Riley also announced that he was aiming to release in Spring 2019.
 
 With a free extra weeks of work, Beta 7 was finally released to the Press Beta Testers!
 
