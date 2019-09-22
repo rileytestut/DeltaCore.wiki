@@ -2,24 +2,24 @@
 
 * Custom skins for touch controls
 * Phone vibration for controller feedback
-* Fully optimized iPad support (split-screen)
 * MFi controller support and input mapping
 * Xbox and PlayStation controller support and input mapping (iOS 13+)
 * Full keyboard support and input mapping
 * Home screen icon 3D Touch shortcut
-* Automatic cover art and custom
+* Automatic cover art and ability to add custom art
 * Save states with the ability to lock
-* In-app browser
 * Sustain button
-* Cloud syncing for ROMs, saves and cheat codes
+* Cloud syncing for ROMs, saves, save states, cheat codes, and controller mappings
 * Cloud syncing version history
-* Cheat codes
-* Airplay Support
+* Cheat code support
 * WarioWare Twisted! support
 
 ## Future Features 
 ### This list is only possible, not guaranteed
 
+* In-app browser
+* Optimized Airplay Support
+* Fully optimized iPad support (split-screen)
 * Multiplayer support for various consoles and handhelds
 * Native Apple TV support
 * Touch controls using 3D Touch (so you can rest your fingers on the screen but buttons won’t activate unless you press harder)
