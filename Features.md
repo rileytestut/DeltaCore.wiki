@@ -3,12 +3,13 @@
 * Custom skins for touch controls
 * Phone vibration for controller feedback
 * MFi controller support and input mapping
-* Xbox and PlayStation controller support and input mapping (iOS 13+)
+* Xbox and PlayStation controller support and input mapping (iOS 13+ only)
 * Full keyboard support and input mapping
 * Home screen icon 3D Touch shortcut
 * Automatic cover art and ability to add custom art
-* Save states with the ability to lock
-* Sustain button
+* Ability to search a database of cover art in-app
+* Save states with the ability to lock from changes
+* Ability to sustain buttons
 * Cloud syncing for ROMs, saves, save states, cheat codes, and controller mappings
 * Cloud syncing version history
 * Cheat code support
