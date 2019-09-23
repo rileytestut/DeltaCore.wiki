@@ -22,7 +22,7 @@ However, you are not limited to these standard controller skins. Additional cont
 
 While controller skins serve as a beautiful way to play games, some games require more complex control schemes that cannot be easily performed on a touch screen. Apple realized this too, and with iOS 7 brought official support for MFi-certified game controllers. Of course, Delta supports all MFi controllers, allowing you to use real physical buttons when playing games.
 
-Starting with iOS 13, Apple extended support to both Xbox One S controllers and PlayStation Dual Shock 4 controllers. Unfortunately, devices running iOS 10 through 12 will be unable to utilize the Xbox or PlayStation controller inputs, but for those running iOS 13 or greater, Delta will support them!
+Starting with iOS 13, Apple extended support to both Xbox One S controllers and PlayStation Dual Shock 4 controllers. Unfortunately, devices running iOS 12 will be unable to utilize the Xbox or PlayStation controller inputs, but for those running iOS 13 or greater, Delta will support them!
 
 However, the buttons on controllers don't always match up with Delta's emulated systems. For instance, GBC games have A, B, Start and Select buttons, whereas MFi controllers have A, B, X, Y buttons, but no Start and Select. To compensate for this, Delta will have a default input mapping for each system that we felt was as convenient as possible (such as in this case, mapping the MFi controllers X and Y buttons to GBC's Select and Start inputs, respectively). 
 
