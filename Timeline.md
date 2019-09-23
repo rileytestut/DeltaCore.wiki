@@ -74,3 +74,8 @@ Being a huge fan of teasers, Riley Testut released the above tweet with a video 
 <blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">Happy June everyone! Figured I’d start the month off right by sending out Delta w/ N64 support to press testers later today 🎉</p>&mdash; Riles 🤷‍♂️ (@rileytestut) <a href="https://twitter.com/rileytestut/status/1134869628499316736?ref_src=twsrc%5Etfw">June 1, 2019</a></blockquote>
 
 In addition to sending the 8th beta to the press testers, Riley Testut also sent the application (.ipa format) to anyone at Apple's WWDC (World Wide Developers Conference) to help entertain themselves while they were waiting around. If only we had known that we could spend $1000 on a WWDC ticket AND get a Delta beta!
+
+After a great deal of work across the summer, Riley Testut tweeted:
+
+<blockquote class="twitter-tweet"><p lang="en" dir="ltr">this is the week y’all 🙂</p>&mdash; Riles 🤷‍♂️ (@rileytestut) <a href="https://twitter.com/rileytestut/status/1175834919525765120?ref_src=twsrc%5Etfw">September 22, 2019</a></blockquote>
+
