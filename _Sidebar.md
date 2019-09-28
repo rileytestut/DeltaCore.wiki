@@ -10,4 +10,8 @@
 
 [N64DeltaCore](/rileytestut/N64DeltaCore)
 
-[Harmony (Syncing Framework)](/rileytestut/Harmony-Dropbox)
+[NDSDeltaCore](/rileytestut/NDSDeltaCore)
+
+[Harmony-Dropbox](/rileytestut/Harmony-Dropbox)
+
+[Harmony-Drive](/rileytestut/Harmony-Drive)
