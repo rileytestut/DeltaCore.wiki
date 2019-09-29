@@ -29,7 +29,7 @@ Simply long-press the image of the ROM you want to delete, press the delete butt
 Yes, save files (.sav), ROMs, save states and cheats can be transferred. However, only save files and ROMs will work with other emulators as Delta save states and cheat files are only compatible with Delta. Open iTunes with your iOS device plugged in, then click on your device in the top right corner. Click "Apps" at the top of the screen, then scroll to down to the "File Sharing" section. Click Delta, and now you can drag the “Database” folder to your desktop. Inside the folder is all of your data.
 
 **If I delete Delta, will I lose my data?**
-Yes. If the app no longer opens, copy all of your data to your computer (the database folder) so they are not lost, then you can try reinstalling the app and dragging your data back in. However, if you do delete the app from your phone but had cloud syncing enabled, your data in Dropbox or Google Drive will be safe and able to sync when you get Delta reinstalled.
+Yes. If the app no longer opens, copy all of your data to your computer (the database folder) so it is not lost, then you can try reinstalling the app and dragging your data back in. However, if you do delete the app from your phone but had cloud syncing enabled, your data in Dropbox or Google Drive will be safe and able to sync when you get Delta reinstalled.
 
 ## General Features
 
@@ -42,7 +42,7 @@ While playing a game, tap the Menu button, then tap the "Sustain Button" icon. T
 **How do I change the graphics filters?**
 This is not yet supported but coming in a post v1.0 update.
 
-**Does Delta support iPad’s?**
+**Does Delta support iPads?**
 Yes! Not only does your game look amazing on the bigger screen, but you can continue playing your games while in multitasking splitview. Custom skins will continue to work as well.
 
 **Can I link two devices with Delta running over WiFi/Bluetooth so I can trade Pokémon/battle/whatever else requires two GBAs?**
