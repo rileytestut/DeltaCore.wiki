@@ -29,8 +29,10 @@ Follow [@rileytestut](https://twitter.com/rileytestut/) and [@1carolinemoore](ht
 ### [GlideN64](https://github.com/gonetz/GLideN64) / [Mupen64plus](https://github.com/mupen64plus/mupen64plus-core)
 * Nintendo 64
 
-# Future Systems May Include
+### [DeSmuMe](https://github.com/TASVideos/desmume)
 * Nintendo DS
+
+# Future Systems May Include
 * GameCube
 * PlayStation 1
 * PlayStation Portable
