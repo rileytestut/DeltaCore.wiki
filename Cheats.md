@@ -46,7 +46,7 @@ As part of a later update to Delta, there will be a database of cheats in which 
 
 **Game Genie**
 
-* Format is XXXXXX
+* Format is XXXXXX or XXXXXXXX
 
 ## Super Nintendo Entertainment System
 
