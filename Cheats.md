@@ -18,7 +18,7 @@ As part of a later update to Delta, there will be a database of cheats in which 
 |-------------------------------------------|-----------------------------|---------------------------------------
 | **Game Boy / Game Boy Color**             | GameShark<br>Game Genie     | `XXXXXXXX`<br>`XXX YYY ZZZ`
 | **Game Boy Advance**                      | GameShark<br>Code Breaker   | `XXXXXXXX YYYYYYYY`<br>`XXXXXXXX YYYY`
-| **Nintendo / Famicom**                    | Game Genie                  | `XXXXXX`
+| **Nintendo / Famicom**                    | Game Genie                  | `XXXXXX`, `XXXXXXXX`
 | **Super Nintendo / Super Famicom**        | GameShark<br>Game Genie     | `XXXXXXXX`<br>`XXXX YYYY`
 | **Nintendo 64**                           | GameShark                   | `XXXXXXXX YYYY`
 
