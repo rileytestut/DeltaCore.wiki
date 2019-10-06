@@ -1,18 +1,33 @@
-# ⚠️ Warning: Tutorial still under construction ⚠️
-This will need some major proofreading. Most of the content is copied from the gba4ios tutorial, some of it is edited to my own knowledge of the updated skin system. It also lacks any specifics for the iPad compatible skins, I figured it would be better to add that once its actually implemented.
+# ⚠️ Warning ⚠️
+This tutorial currently lacks any information regarding iPad custom skins. Details about iPad skins will be included once they arrive in Delta. Be aware that the properties of Delta Skins may change over time.
 
 # Delta Custom Skins
 
-Delta Emulator Controllers were designed with the purpose of allowing custom skins to be produced. This allows anyone to create their own skins that may or may not resemble a controller and map the button presses however they want. Please read on if you are interested in making your own skin, or just want to know how custom skins work.
+Delta Emulator was designed with the purpose of allowing custom skins to be produced *by anyone*. This allows everyone to create their own skins for either functionality or creativity. Please read on if you are interested in making your own skin or just want to know how Delta's custom skins work.
+
+## Download templates
+
+The following links will allow you to directly download each of the default skins for each of the systems Delta supports. It is advisable for beginners to base their skin off of the existing templates. You can download them individually or in one zip file if you plan on making skins for various systems.
+
+* [NES](https://github.com/rileytestut/NESDeltaCore/raw/master/NESDeltaCore/Controller%20Skin/Standard.deltaskin)
+* [SNES](https://github.com/rileytestut/SNESDeltaCore/raw/master/SNESDeltaCore/Controller%20Skin/Standard.deltaskin)
+* [N64](https://github.com/rileytestut/N64DeltaCore/raw/master/N64DeltaCore/Controller%20Skin/Standard.deltaskin)
+* [GBC](https://github.com/rileytestut/GBCDeltaCore/raw/master/GBCDeltaCore/Controller%20Skin/Standard.deltaskin)
+* [GBA](https://github.com/rileytestut/GBADeltaCore/raw/master/GBADeltaCore/Controller%20Skin/Standard.deltaskin)
+* [NDS](https://github.com/rileytestut/DSDeltaCore/raw/master/DSDeltaCore/Controller%20Skin/Standard.deltaskin)
+* [Download All](https://drive.google.com/uc?authuser=0&id=1RQsKmhS38JTjtdmZ3YjcSFZ1KojXzPWI&export=download)
+
+Please note that the Nintendo DS default skin is still currently the same design as SNES with modifications to fit the screen size of the DS.
+
 
 ## Skin Basics
 
-All delta skins are contained in .deltaskin files like Standard.deltaskin for example. These are actually just .zip files with the extension renamed. So if you if change the extension name back to .zip you can now access the files contained within. These files should include images of different sizes and orientations and a the info.json file.
+All delta skins are contained in ```.deltaskin``` files, for example, all the default skins included with Delta are named ```Standard.deltaskin```. These are actually just ```.zip``` files with the extension renamed. So if you change the extension name from ```.deltaskin``` to ```.zip```, you can now access the files contained within. These files should include images of different sizes and orientations which have a ```.pdf``` extension and a single ```info.json``` file.
 
-The info.json contains all the necessary information for a skin to function, excluding the images. This information includes:
-* Name
-* Indentifier
-* GameTypeIdentifier
+The info.json contains all the necessary information for a skin to function properly. This information includes:
+* name
+* indentifier
+* gameTypeIdentifier
 * Image Names
 * Button Mappings
 * Whether landscape supports opacity
@@ -20,9 +35,12 @@ The info.json contains all the necessary information for a skin to function, exc
 
 (Don’t worry if you’re already confused, all of these will be explained further in this tutorial.)
 
-As you can tell from the extension, this file is a JSON file. Although JSON files are primarily used by web services to transfer data, it was chosen to be used in Delta skin files due to its simplicity. Everything in this tutorial can be done via the included text editor on your computer, but it's strongly recommended you use an application designed to open and edit JSON files, as this is much less error-prone (and easy!). If you're using a Mac, Cocoa JSON Editor is what is used to make the JSON files for the included skins, but any other JSON editor will work fine.
+As you can tell from the extension, this file is a JSON file. Although JSON files are primarily used by web services to transfer data, it was chosen to be used in Delta skin files due to its simplicity. Everything in this tutorial can be done via the included text editor on your computer, but it's strongly recommended you use an application designed to open and edit JSON files, as this is much less error-prone (and easy!).
 
-Open up the info.json file and you should see these five items.
+* For Mac, Cocoa JSON Editor was used to make the JSON files for the included default skins, but any other JSON editor will work fine.
+* For Windows, using an online editor is probably easiest but a powerful text editor like Atom, Sublime Text, or Coda will work as well.
+
+Open up the ```info.json``` file and you should see these five items.
 
 * name
 * indentifier
@@ -30,7 +48,7 @@ Open up the info.json file and you should see these five items.
 * debug
 * representations
 
-In this section, we’ll focus on the first 4.
+Each one will be explained further below.
 
 ### name
 
@@ -38,11 +56,11 @@ This item is rather self-explanatory, this is what the skin will be called withi
 
 ### identifier
 
-This is how Delta internally uses and stores skin files. To ensure that one skin doesn't overwrite another skin, each skin identifier should be unique. For example, the default Delta skins have the identifier com.Delta.gba.standard.
+This is how Delta internally uses and stores skin files. To ensure that one skin doesn't overwrite another skin, each skin identifier should be unique. The default Delta skins have the identifier com.Delta.gba.standard. However, it is recommended that you follow Apple's reverse-dns format for this to ensure it is unique. For example, use com.rileytestut.retro. The actual value of identifier doesn't matter so long as it is unique.
 
 ### gameTypeIdentifier
 
-This is how Delta further determines the compatibility of each skin and identifies it. Similar to the identifier, the goal is for each gameTypeIndentifier to be unique. Apple recommends using the reverse-DNS format (com.[designer name].[skin name]) when making an app identifier, so we recommend a similar format for skin identifiers. For example, the default Delta skins have the gameTypeIdentifier com.rileytestut.Delta.game.gba.
+This is how Delta further determines the compatibility of each skin. Unlike the identifier, each gameTypeIdentifier needs to remain the same for Delta to identify which system the skin belongs to. For example, the Standard GBA skin has the following gameTypeIdentifier: com.rileytestut.Delta.game.gba.
 
 ### debug
 
@@ -56,9 +74,13 @@ Almost every time you create or modify a skin, you'll be changing the images tha
 
 Delta detects what orientations are supported in a skin by the presence of the portrait and landscape items in the info.json file. If you wanted to have a portrait-only skin, you'd need to delete the landscape item; similarly, if you wanted to have a landscape-only skin, you'd need to delete the portrait item. Of course, if you wanted to support both orientations, you don't need to delete either.
 
-It is suggested that you close all brackets (using the arrows found on the left side of the JSON editor) for the purpose of readability.
+It is suggested that you close all brackets (using the arrows normally found on the left side of the JSON editor) for the purpose of readability.
 
-On the info.json file, contained within “representations,” open up the device (iPad/iPhone) of your choice and the orientation of your choice (typically by clicking an arrow to the left of the name). Once opened up, you'll see three new items:
+On the info.json file, contained within “representations,”  you will find another bracketed category called iPhone. When iPad support is released, this is where you will be able to select iPad or iPhone.
+
+Inside the iPhone category, you'll see two new more categories: **standard** and **edgeToEdge**. Standard contains the details for skins that support for regular iPhones. EdgeToEdge gives the skin support for all X-series devices with the taller screen size. Again, you don't have to include both categories and the skin should still work for the iPhones of the chosen variety.
+
+Open
 
 * assets
 * items
@@ -70,9 +92,9 @@ For the purposes of this section, we will only focus on the **assets** and **tra
 
 ### translucent
 
-You can determine whether the orientation you're editing should support Delta's customizable opacity feature. Typically, only landscape skins that go on top of the game screen support this feature, but there's nothing stopping you from enabling it on other types of skins, or even disabling it for your own landscape overlay skin. To enable this feature, set the value to true. If you want to disable this feature, set it to false.
+You can determine whether the orientation you're editing should support Delta's customizable opacity feature. Typically, only landscape skins that go on top of the game screen support this feature, but there's nothing stopping you from enabling it on portrait skins or disabling it for your own landscape overlay skin. To enable this feature, set the value to true. If you want to disable this feature, set it to false, or delete it entirely.
 
-### assets (needs updated information)
+### assets
 
 The assets section is used to load the controller skin images. It should be in this format "resizable" : "name_of_file" In the standard skins it looks like this  "resizable" : "iphone_landscape.pdf" and we __strongly__ recommend that you name your images in a similar naming convention. But you can change the names of your images to anything you want so long as each one is unique and your info.json file reflects that name.
 
@@ -80,21 +102,27 @@ If all you want to do is change the images of an existing skin or one of the "de
 
 ## Mapping Buttons
 
-Congratulations, if you have gotten this far in the tutorial, you know enough to make simple modifications of how a skin looks. However, skins offer more than just the ability to switch out images; they also give you full control over exactly where the buttons should go, how big they should be, and also where the game screen itself should be placed. Combining all of these, you can create very unique (read: strange) layouts for your skins, or maybe just make the game screen a bit smaller when in landscape mode. The point is, skins were designed to be flexible, and this section will show you just how to take advantage of everything!
+Congratulations, if you have gotten this far in the tutorial, you know enough to make simple modifications of how a skin looks. However, skins offer more than just the ability to switch out images; they also give you full control over exactly where the buttons should go, how big they should be, and also where the game screen itself should be placed. Combining all of these, you can create incredibly different layouts for your skins, or maybe just make the game screen a bit smaller when in landscape mode. The point is, skins were designed to be flexible, and this section will show you just how to take advantage of everything!
 
-Now, let's take a look at the format of how each button is mapped. Open any button up, and you should see four or five items:
+Now, lets take a look at those items we skipped over previously: mappingSize, extendedEdges, and items.
 
-* x 
-* y 
-* width 
-* height 
+### MappingSize
+
+This is the **point** size height and width of your image. Everything on each skin is mapped in points. On regular displays one point is one pixel but on retina displays, one point is actually four pixels; two pixels wide and two pixels tall. So even though the iPhone image is 640 x 480 pixels, everything should be mapped as if it were 320 x 240.
+
+### ExtendedEdges
+
+
+
+let's take a look at the format of how each button is mapped. Open any button up, and you should see four or five items:
+
+* x
+* y
+* width
+* height
 * extendedEdges (certain button mappings in the default skins may not have this)
 
 The first four items define the exact location of the button in the image in pixels, with no padding around it. The extendedEdges item is something special that we use to add padding around the buttons to increase the touch area, but we'll look at that later.
-
-Everything on each skin is mapped in **points**. On regular displays one point is one pixel but on retina displays, one point is actually four pixels; two pixels wide and two pixels tall. So even though the iPhone image is 640 x 480 pixels, everything should be mapped as if it were 320 x 240.
-
-NOTE: All types of screens are retina except for the iPhone X which has a _Super Retina_ display. So, if you're mapping anything other than an iPhone X image, it's recommended that you copy the image, downsize it to half its original width and height, and then map it.
 
 Exactly how you find the location and size of the skin buttons may vary, but all Delta skins were mapped by downsizing images to non-retina sizes, opening them in **Photoshop**, and using a combination of masks and the Info window to find the exact pixel locations of each button. Once you find the required information, you can fill in the button mappings for each button ( x and y refer to the x and y co-ordinates of the top left of the button location).
 
@@ -144,28 +172,28 @@ Some skins (typically landscape skins) may choose to position the game screen th
 
 In addition to the extendedEdges item in each button mapping, there is also a orientation-specific extendedEdges item. Each extendedEdges item consists of four sub-items: top, bottom, left, and right. These four items "extend" the edge of a button in that direction by whatever value it has been set to. For example, the A button may have a mapping of:
 
-* x: 15 
-* y: 100 
-* width: 80 
+* x: 15
+* y: 100
+* width: 80
 * height: 80
 
 However, maybe the orientation-specific extendedEdges has a value of 10 in all directions. Now, the actual touch target of the A button would be:
 
-* x: 5 
-* y: 90 
-* width: 100 
+* x: 5
+* y: 90
+* width: 100
 * height: 100
 
 This has two benefits:
 
-1.  It is easier to map buttons, since all you need to worry about is mapping the exact location of the button, and adding the padding later. 
+1.  It is easier to map buttons, since all you need to worry about is mapping the exact location of the button, and adding the padding later.
 2.  This allows padding to be added to the D-Pad and Menu button without messing up the internal calculations Delta uses for each button.
 
 Another reason to use extendedEdges is to ensure the touch targets of buttons near the edges of the screen actually extend to the edge. This is very important, because if you don't do this, it's easy for the user to tap near the edge of the screen but not perform any action due to the touch targets not extending far enough. To make this an easy fix, each button mapping also has its own extendedEdges item, which will overwrite the orientation-specific version if you enter a value for it. For example, let's take the A button example above. With the orientation-specific extendedEdges, you may notice that it is only 5 points away from the left edge of the screen. To get the best experience out of using your skin, you should make sure it extends all the way to the left edge. To do this, open up the a button mapping, and then open up its own extendedEdges. Once that's opened, set left to 5, and save. Now, the touch target of the A button will be:
 
-* x: 0 
-* y: 90 
-* width: 105 
+* x: 0
+* y: 90
+* width: 105
 * height: 100
 
 Good, it extends all the way to edge! Per-button extendedEdges can also be applied simply to tweak the extendedEdges of a button. For instance, typically Delta uses a global 7-point padding for every button on iPhones, but uses 15-points on the D-Pad, since the user is more likely to miss it due to moving their finger around more. Just remember, map all buttons exactly as they appear on the skin with no padding, and then use extendedEdges to add the padding later.
@@ -182,12 +210,12 @@ NOTE 2: When renaming the extension, make sure the extension actually changes. S
 
 Once you have your .deltaskin file, you need to import it into Delta. If you're working at your computer, generally the easiest way to do this is via iTunes. To import via iTunes, you can follow these instructions:
 
-1.  Connect your iOS device to your computer. 
-2.  Open iTunes. 
-3.  Click on your device that appears in the top right corner. 
-4.  Click the Apps tab near the top of the iTunes window. 
-5.  Scroll down to File Sharing. 
-6.  Click Delta, then drag the skin file into Delta Documents. 
+1.  Connect your iOS device to your computer.
+2.  Open iTunes.
+3.  Click on your device that appears in the top right corner.
+4.  Click the Apps tab near the top of the iTunes window.
+5.  Scroll down to File Sharing.
+6.  Click Delta, then drag the skin file into Delta Documents.
 7.  Launch Delta on your device, open Settings, and select the new skin you imported.
 
 If you don't want to transfer through iTunes, you can always send it to your device via Email, iMessage, or via downloading through a web server. Once you receive it on your device, Open In... Delta, and then you can select the newly imported skin in Delta’s settings.
