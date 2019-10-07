@@ -196,6 +196,10 @@ Some skins may have an AB button. When pressed, this button actually presses bot
 
 While the Start button typically pauses the game, this pauses the entire emulator, and allows you to access features such as Save States, Cheat Codes, Fast Forward, etc. As always, make sure to map it exactly without padding, since the pause menu that appears relies on the mapping to position itself.
 
+### touchscreen
+
+This one is specific to Nintendo DS. The mapping must be precise so that the finger / stylus will interact with the screen appropriately. It's also worth noting that the extended edges should not be enabled for this item.
+
 ### buttons chart
 
 | Button     | GB(C)   | GBA     | DS      | NES     | SNES    | N64     |
