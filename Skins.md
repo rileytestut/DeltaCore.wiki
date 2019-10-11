@@ -217,7 +217,7 @@ This one is specific to Nintendo DS. The mapping must be precise so that the fin
 | r          |         | &check; | &check; |         |         | &check; |
 | z          |         |         |         |         |         | &check; |
 
-It is recommended that you remove any buttons from your skin that do not have an input for the system the skin works with. Otherwise, the user may be confused when tapping the button doesn't do anything.
+It is recommended that you remove any buttons from your skin that do not have an input for the system the skin works with. Otherwise, the user may be confused when tapping a button that doesn't do anything.
 
 # Finishing the Skin
 
