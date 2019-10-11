@@ -186,7 +186,7 @@ The plus-button-like control usually located on the left side of the skin. Typic
 
 ### thumbstick
 
-The thumbstick is used specifically for N64 skins, since it's the only system that Delta currently supports with a thumbstick. This item includes an additional property, "thumbstick," which contains the name, width and height of a separate thumbstick image which will move around the screen with the user's thumb. Similar to the dpad, the mapping is vital that you use the exact position of the button and
+The thumbstick is typically used for N64 skins, since it's the only system that Delta currently supports with a thumbstick. But you can actually use a thumbstick instead of a dpad on your skin! This item includes an additional property, "thumbstick," which contains the name, width and height of a separate thumbstick image which will move around the screen with the user's thumb. Similar to the dpad, the mapping is vital that you use the exact position of the button. 
 
 ### ab
 
