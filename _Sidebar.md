@@ -1,5 +1,7 @@
 ### Repository Links
 
+[Delta](/rileytestut/Delta)
+
 [GBCDeltaCore](/rileytestut/GBCDeltaCore)
 
 [GBADeltaCore](/rileytestut/GBADeltaCore)
