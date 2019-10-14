@@ -6,7 +6,7 @@
 
 Delta Emulator is an iOS multi-system emulator written from the bottom up by Riley Testut, the previous lead developer of popular emulator, GBA4iOS.
 
-The actual "emulators" are not found in this framework because Delta was designed to be extremely modular. Each system that Delta can emulate has its own framework that contains the emulation core. The frameworks are then implemented into the _beautiful_ user interface created by this main framework. The links to each separate github repository can be found on the sidebar to the **right.** On this note, please report system-specific bugs to their corresponding repository (Ex. Pokémon Emerald bug/glitch goes to GBA).
+The actual "emulators" are not found in this framework because Delta was designed to be extremely modular. Each system that Delta can emulate has its own framework that contains the emulation core. Those frameworks are then implemented by this main framework. The links to each separate github repository can be found on the sidebar to the **right.** On this note, please report system-specific bugs to their corresponding repository (Ex. Pokémon Emerald bug/glitch goes to GBA).
 
 Delta Emulator’s official website is [DeltaEmulator.com](http://deltaemulator.com/). The emulator is downloadable from the [AltStore.](http://AltStore.io) 
 
@@ -29,7 +29,7 @@ Follow [@rileytestut](https://twitter.com/rileytestut/) and [@1carolinemoore](ht
 ### [GlideN64](https://github.com/gonetz/GLideN64) / [Mupen64plus](https://github.com/mupen64plus/mupen64plus-core)
 * Nintendo 64
 
-### [DeSmuMe](https://github.com/TASVideos/desmume)
+### [DeSmuMe](https://github.com/TASVideos/desmume) (beta)
 * Nintendo DS
 
 # Future Systems May Include
