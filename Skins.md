@@ -100,14 +100,14 @@ You can determine whether the orientation you're editing should support Delta's 
 
 ### assets
 
-The assets section is used to load the controller skin images. It should be in this format "resizable" : "name_of_file" In the standard skins it looks like this  "resizable" : "iphone_landscape.pdf" and we __strongly__ recommend that you name your images in a similar naming convention. But you can change the names of your images to anything you want so long as each one is unique and your info.json file reflects that name.
+The assets section is used to load the controller skin images. It should be in this format "resizable" : "name_of_file" In the standard skins it looks like this: ```"resizable" : "iphone_landscape.pdf"``` and we __strongly__ recommend that you name your images in a similar naming convention. But you can change the names of your images to anything you want so long as each one is unique and your info.json file reflects that name.
 
-If you'd rather use ```.png``` images, it will require a little more work. You will need to have three differently sized images instead: small, medium, and large.
+If you'd rather use ```.png``` images, it will require a little more work. You will need to have three differently sized images instead: small, medium, and large. When writing them in the JSON file it will look like this:  ```"small" : "iphone_landscape_small.pdf"``` and again, following the naming convention is recommended. Each ```.png``` image will need to be a size that corresponds with the following devices sizes:
 
 For standard (aka non-X-series) devices:
-* Small = iPhone SE size
-* Medium = iPhone 8 size
-* Large = iPhone 8 Plus size
+* Small = iPhone SE
+* Medium = iPhone 8
+* Large = iPhone 8 Plus
 
 For edgeToEdge (aka X-series) devices:
 * Small = iPhone 11 Pro
@@ -223,13 +223,13 @@ It is recommended that you remove any buttons from your skin that do not have an
 
 At this point, you have everything you need to convert the files into a skin file you can start using in Delta! Now, the last thing to do is to actually import it into Delta, which thankfully is the easiest part.
 
-Every .deltaskin file is just a zip file with the .zip extension renamed. That means, to turn your files into a skin file, all you need to do is compress all the individual files into one zip file and rename the extension .deltaskin.
+As you learned previously, every ```.deltaskin ``` file is just a zip file with the ```.zip ``` extension renamed. That means, to turn your files into a skin file, all you need to do is compress all the individual files into one zip file and rename the extension ```.deltaskin ```.
 
 Please take note that:
 * When compressing the files, make sure to compress the files themselves, and not the containing folder. If you zip the folder and not the files directly, Delta will not be able to extract the files correctly upon import, which will prevent the skin file from being used.
 * When renaming the extension, make sure the extension actually changes. Sometimes, the file may look like its extension was changed, but the computer might have (invisibly) added the extension back on the end of the filename. On a Mac, the best way to ensure the extension changes properly is to right-click the file, click Get Info, and then change the extension there.
 
-Once you have your .deltaskin file, you need to import it into Delta. If you're working at your computer, generally the easiest way to do this is via iTunes. To import via iTunes, you can follow these instructions:
+Once you have your ```.deltaskin``` file, you need to import it into Delta. If you're working at your computer, generally the easiest way to do this is via iTunes. To import via iTunes, you can follow these instructions:
 
 1.  Connect your iOS device to your computer.
 2.  Open iTunes.
