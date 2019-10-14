@@ -46,7 +46,7 @@ A succinct list of everything Delta can do.
 ## [Delta Cheat Codes](/rileytestut/DeltaCore/wiki/Cheats)
 All the cheat code formats allowed in Delta.
 
-## [Delta Inputs](/rileytestut/DeltaCore/wiki/Input)
+## [Delta Inputs](/rileytestut/DeltaCore/wiki/Inputs)
 Ever wonder how many different ways you can play your games?
 
 ## [Delta Cloud Syncing](/rileytestut/DeltaCore/wiki/Syncing)
