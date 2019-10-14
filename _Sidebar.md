@@ -14,6 +14,8 @@
 
 [NDSDeltaCore](/rileytestut/NDSDeltaCore)
 
+[Harmony](/rileytestut/Harmony)
+
 [Harmony-Dropbox](/rileytestut/Harmony-Dropbox)
 
 [Harmony-Drive](/rileytestut/Harmony-Drive)
