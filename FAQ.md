@@ -2,10 +2,12 @@
 ## Frequently Asked Questions
 
 **How can I install Delta Emulator?**
-Unlike other iOS apps, you cannot install Delta from the app store. As of right now, there is not currently a method for installing Delta while it is in closed beta. More information about the distribution method will be announced closer to the release.
+Unlike other iOS apps, you cannot install Delta from the app store. As of right now, the recommended installation method is through the use of the [AltStore.](http://AltStore.io) This method does currently require a computer, so it may not work for you. 
 
 **What devices are supported?**
 Delta supports all devices iOS 12.2 and up, including special optimizations for the iPhone X series! Meaning "iPhone 5s and later, all iPad Air models and later, iPad mini 2 and later and iPod touch 6th generation" models are supported.
+
+Note: If you have an iOS 12 but not 12.2 or above device, you can find an ipa of delta that is compatible with iOS 12.0 and up in the releases section of [Delta’s source code.](/rileytestut/Delta/releases)
 
 ## Usage
 
@@ -23,27 +25,29 @@ There are currently 3 ways to add games to Delta:
 Check out the ROM guidelines for each system [here](/rileytestut/DeltaCore/wiki/ROMs). If your ROM meets the guidelines and still doesn’t work, you might have a corrupted ROM and you should replace it with a new one. Double check that the ROM is zipped correctly - only the the ROM itself should be zipped, not a folder with the ROM inside.
 
 **How do I delete games from Delta?**
-Simply long-press the image of the ROM you want to delete, press the delete button and confirm any additional dialogue that pops up. Any save data or ROMs that you have in Dropbox or Google Drive will _not_ be deleted.
+Simply long-press the image of the ROM you want to delete, press the delete button and confirm any additional dialogue that pops up. Please be warned though, saves, ROMs and other associated data that you have in Dropbox or Google Drive _will_ be deleted.
 
 **Can I transfer files between my device and my computer?**
-Yes, save files (.sav), ROMs, save states and cheats can be transferred. However, only save files and ROMs will work with other emulators as Delta save states and cheat files are only compatible with Delta. Open iTunes with your iOS device plugged in, then click on your device in the top right corner. Click "Apps" at the top of the screen, then scroll to down to the "File Sharing" section. Click Delta, and now you can drag the “Database” folder to your desktop. Inside the folder is all of your data.
+Yes, all data can be transferred and backed up on your computer. However, only save files and ROMs will work with other emulators as Delta save states and cheat files are only compatible with Delta. Open iTunes with your iOS device plugged in, then click on your device in the top right corner. Click "Apps" at the top of the screen, then scroll to down to the "File Sharing" section. Click Delta, and now you can drag the “Database” folder to your desktop. Inside the folder is all of your data.
+
+Note: In order to find a specific game, you will need to long press a rom in Delta, hit share, then copy deep link. The unique combination of characters following “/game/“ is the name of your file in the database folder.
 
 **If I delete Delta, will I lose my data?**
-Yes. If the app no longer opens, copy all of your data to your computer (the database folder) so it is not lost, then you can try reinstalling the app and dragging your data back in. However, if you do delete the app from your phone but had cloud syncing enabled, your data in Dropbox or Google Drive will be safe and able to sync when you get Delta reinstalled.
+Yes. If the app no longer opens, copy all of your data to your computer (the database folder) so it isn’t lost, then you can try reinstalling the app and dragging your data back in. However, if you do delete the app from your phone but had Delta cloud syncing enabled, your data in Dropbox or Google Drive will be safe and able to sync download when you get Delta reinstalled.
 
 ## General Features
 
 **How can I enable Fast-Forward?**
 While playing a game, tap the Menu button, then tap the "Fast Forward" icon (two triangles pointed right). Or, if you have an MFi controller or a keyboard connected to your device, you can configure one of the buttons to enable fast forward whenever it is held down.
 
-**How do I sustain a button?**
-While playing a game, tap the Menu button, then tap the "Sustain Button" icon. This will bring up the controller so you can choose which button to sustain. Or, if you have an MFi controller connected to your device, you can configure one of the buttons to enter sustain button mode whenever it is held down. Once you have done this, either tap the button you want to remain pressed, or press anywhere there isn't a button to cancel or un-sustain a previously sustained button.
+**How do I hold a button?**
+While playing a game, tap the Menu button, then tap the "Hold Button" icon. This will bring up the controller so you can choose which button to sustain. Or, if you have an MFi controller connected to your device, you can configure one of the buttons to enter hold button mode whenever it is held down. Once you have done this, tap the buttons you want to remain pressed. Then press the menu button to exit.
 
 **How do I change the graphics filters?**
-This is not yet supported but coming in a post v1.0 update.
+This is not yet supported but is planned for a later update.
 
 **Does Delta support iPads?**
-Yes! Not only does your game look amazing on the bigger screen, but you can continue playing your games while in multitasking splitview. Custom skins will continue to work as well.
+Yes. The public release of Delta only supports a letterboxed version of Delta currently. Full iPad support with custom skins is currently in development.
 
 **Can I link two devices with Delta running over WiFi/Bluetooth so I can trade Pokémon/battle/whatever else requires two GBAs?**
 Not yet, but you can transfer the saves to your computer and link them together using a program such as [VBA-Link](http://www.vbalink.info/download-gba-emulator.htm). This feature may be coming to Delta eventually! 🤞
@@ -56,7 +60,7 @@ While playing a game, tap the Menu button, then tap "Save State". From the menu 
 **How can I load a save state?**
 While playing a game, tap the Menu button, then tap "Load State". Tap the save state you want to load, and the game will resume from that point. You can also load the latest save state by force touching on a game, and then swiping up. If you want to choose a specific state, you can long press on the game, tap “Save States” and then select the state you wish to load. 
 
-**Note:** 
+Note:
 When this action is performed an Auto save state will be created to allow you to return to your previous position in the game if the load was a mistake. Additionally, loading and creating save states does not change your save file, so remember to save when available as well.
 
 **Can I rename save states?**
@@ -107,12 +111,13 @@ From the main menu, tap the settings icon in the top left corner. Scroll down to
 **How can I add more skins?**
 There are three ways to add skins to Delta:
 
-* Open a web browser (Ex. Safari, Chrome, etc.) on your iOS device, and go to any Delta skins website (such as GBA4iOSkins.com). Find the skin you want, and download it. Once it's downloaded, tap either "Open in Delta..." or "Open In..." then tap Delta, and it'll appear for you to select in the skin selection view.
+* Open a web browser (Ex. Safari, Chrome, etc.) on your iOS device, and go to any Delta skins website (such as https://skins4delta.com or https://delta-skins.github.io/). Find the skin you want, and download it. Once it's downloaded, tap either "Open in Delta..." or "Open In..." then tap Delta, and it'll appear for you to select in the skin selection view.
 * Download a .deltaskin file from a Delta skin website on your computer. Open iTunes with your iOS device plugged in, then click on your device in the top right corner. Click "Apps" at the top of the screen, then scroll to down to the "File Sharing" section. Click Delta, then drag in the skin you want to use.
-* Tap the plus button in the top right corner of the main screen to launch the in-app web browser. Go to any Delta skins website (such as GBA4iOSkins.com). Find the skin you want, and download it. It will automatically appear for you to select in the skin selection view when it's done.
 
-Note: In the future, the following methods will likely be available:
+<!—- Not currently a thing
+* Tap the plus button in the top right corner of the main screen to launch the in-app web browser. Go to any Delta skins website. Find the skin you want, and download it. It will automatically appear for you to select in the skin selection view when it's done.
 * From the skin selection view, tap the plus button in the top right. A list of views will appear with previews of what they look like. Tap the skin you want, and it'll begin downloading to your device.
+—->
 
 **Can I change the controller skin opacity?**
 Yes! From the main menu, tap the gear in the top left corner. Scroll down to Controller Opacity, and move the slider to change how transparent the skins are. (The custom skin has to support opacity for this to work, all default landscape skins do.)
