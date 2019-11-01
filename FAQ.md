@@ -114,10 +114,10 @@ There are three ways to add skins to Delta:
 * Open a web browser (Ex. Safari, Chrome, etc.) on your iOS device, and go to any Delta skins website (such as https://skins4delta.com or https://delta-skins.github.io/). Find the skin you want, and download it. Once it's downloaded, tap either "Open in Delta..." or "Open In..." then tap Delta, and it'll appear for you to select in the skin selection view.
 * Download a .deltaskin file from a Delta skin website on your computer. Open iTunes with your iOS device plugged in, then click on your device in the top right corner. Click "Apps" at the top of the screen, then scroll to down to the "File Sharing" section. Click Delta, then drag in the skin you want to use.
 
-<!—- Not currently a thing
+<!-- Not currently a thing
 * Tap the plus button in the top right corner of the main screen to launch the in-app web browser. Go to any Delta skins website. Find the skin you want, and download it. It will automatically appear for you to select in the skin selection view when it's done.
 * From the skin selection view, tap the plus button in the top right. A list of views will appear with previews of what they look like. Tap the skin you want, and it'll begin downloading to your device.
-—->
+-->
 
 **Can I change the controller skin opacity?**
 Yes! From the main menu, tap the gear in the top left corner. Scroll down to Controller Opacity, and move the slider to change how transparent the skins are. (The custom skin has to support opacity for this to work, all default landscape skins do.)
