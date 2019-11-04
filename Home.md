@@ -1,14 +1,11 @@
-<center>
 
 ![Logo](https://raw.githubusercontent.com/noah978/deltaemulator.github.io/master/images/logotype.svg?sanitize=true)
-
-</center>
 
 Delta Emulator is an iOS multi-system emulator written from the bottom up by Riley Testut, the previous lead developer of popular emulator, GBA4iOS.
 
 The actual "emulators" are not found in this framework because Delta was designed to be extremely modular. Each system that Delta can emulate has its own framework that contains the emulation core. Those frameworks are then implemented by this main framework. The links to each separate github repository can be found on the sidebar to the **right.** On this note, please report system-specific bugs to their corresponding repository (Ex. Pokémon Emerald bug/glitch goes to GBA).
 
-Delta Emulator’s official website is [DeltaEmulator.com](http://deltaemulator.com/). The emulator is downloadable from the [AltStore.](http://AltStore.io) 
+Delta Emulator’s official website is [DeltaEmulator.com](http://deltaemulator.com/) and is downloadable from the [AltStore.](http://AltStore.io) 
 
 Follow [@rileytestut](https://twitter.com/rileytestut/) and [@1carolinemoore](https://twitter.com/1carolinemoore) for updates. Check out [Riley Testut’s Blog](http://rileytestut.com) for previous posts and updates about Delta.
 
@@ -29,13 +26,14 @@ Follow [@rileytestut](https://twitter.com/rileytestut/) and [@1carolinemoore](ht
 ### [GlideN64](https://github.com/gonetz/GLideN64) / [Mupen64plus](https://github.com/mupen64plus/mupen64plus-core)
 * Nintendo 64
 
-### [DeSmuMe](https://github.com/TASVideos/desmume) (beta)
+### [DeSmuMe](https://github.com/TASVideos/desmume) (patreon beta only)
 * Nintendo DS
 
 # Future Systems May Include
+* SEGA Genesis
 * GameCube
-* PlayStation 1
 * PlayStation Portable
+* PlayStation 1
 
 ## [Delta FAQ](/rileytestut/DeltaCore/wiki/FAQ)
 All of the most frequently asked questions about Delta, answered.
