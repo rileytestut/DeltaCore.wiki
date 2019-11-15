@@ -25,7 +25,7 @@ All delta skins are contained in ```.deltaskin``` files, for example, all the de
 
 The info.json contains all the necessary information for a skin to function properly. This information includes:
 * name
-* indentifier
+* identifier
 * gameTypeIdentifier
 * Image Names
 * Button Mappings
