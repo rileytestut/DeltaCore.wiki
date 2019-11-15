@@ -46,7 +46,7 @@ While working with a JSON file, it's suggested that you close all brackets (usin
 Open up the ```info.json``` file and you should see these five items.
 
 * name
-* indentifier
+* identifier
 * gameTypeIdentifier
 * debug
 * representations
