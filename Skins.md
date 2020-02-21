@@ -178,7 +178,7 @@ The first four items define the exact location of the button in the image in poi
 
 Exactly how you find the location and size of the skin buttons may vary, but all Delta skins were mapped by downsizing images to non-retina sizes, opening them in **Photoshop**, and using a combination of masks and the Info window to find the exact pixel locations of each button. Once you find the required information, you can fill in the button mappings for each button ( x and y refer to the x and y co-ordinates of the top left of the button location).
 
-Just so you know what each button does, they're each listed individually below. The more complicated buttons are listed first, then the simple ones are afterwards.
+Just so you know what each button does, they're each listed individually below. The more complicated buttons are listed first, then the simple ones are included in the button charts afterwards.
 
 ### dpad
 
@@ -200,7 +200,7 @@ While the Start button typically pauses the game, this pauses the entire emulato
 
 This one is specific to Nintendo DS. The mapping must be precise so that the finger / stylus will interact with the screen appropriately. It's also worth noting that the extended edges should not be enabled for this item.
 
-### buttons chart
+### button charts
 
 | Button     | GB(C)   | GBA     | DS      | NES     | SNES    | N64     |
 |------------|---------|---------|---------|---------|---------|---------|
@@ -216,6 +216,15 @@ This one is specific to Nintendo DS. The mapping must be precise so that the fin
 | l          |         | &check; | &check; |         |         | &check; |
 | r          |         | &check; | &check; |         |         | &check; |
 | z          |         |         |         |         |         | &check; |
+
+The following are all custom buttons like the menu button. They work across all systems and utilize Delta Emulator features.
+
+| Button            | Function                                     |
+|-------------------|----------------------------------------------|
+| quickSave         | Creates a save state                         |
+| quickLoad         | Loads the most recent save state             |
+| fastForward       | Fast forward as long as the button is held   |
+| toggleFastForward | Turn fast forward on until next button press |
 
 It is recommended that you remove any buttons from your skin that do not have an input for the system the skin works with. Otherwise, the user may be confused when tapping a button that doesn't do anything.
 
