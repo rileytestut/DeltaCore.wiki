@@ -1,5 +1,5 @@
 ### ⚠️ Warning ⚠️
-This tutorial currently lacks any information regarding iPad custom skins. Details about iPad skins will be included once they arrive in Delta. Be aware that the properties of Delta Skins may change over time.
+This tutorial has been moved to [noah978.github.io/Delta-Docs/Skins](https://noah978.github.io/Delta-Docs/Skins). For the latest updates, please go there instead.
 
 # Delta Custom Skins
 
