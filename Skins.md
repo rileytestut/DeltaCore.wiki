@@ -1,5 +1,5 @@
 ### ⚠️ Warning ⚠️
-This tutorial has been moved to [noah978.github.io/Delta-Docs/Skins](https://noah978.github.io/Delta-Docs/Skins). For the latest updates, please go there instead.
+This tutorial has been moved to [noah978.gitbook.io/delta-docs/skins](https://noah978.gitbook.io/delta-docs/skins). For the latest updates, please go there instead.
 
 # Delta Custom Skins
 
